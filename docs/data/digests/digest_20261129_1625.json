@@ -1,0 +1,739 @@
+{
+  "generated_at": "2026-11-29T16:25:02.433052+00:00",
+  "generated_at_cet": "2026-11-29 17:25",
+  "total_articles": 51,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "3a5a98f264f9",
+      "title": "Parkonic announces free parking in Abu Dhabi, Dubai and Sharjah for Eid Al Etihad",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/parkonic-announces-free-parking-in-abu-dhabi-dubai-and-sharjah-for-eid-al-etihad/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:13:23+00:00",
+      "sectors": [],
+      "bilateral_score": 6,
+      "relevance_score": 6
+    },
+    {
+      "id": "ab12ad7cc7ce",
+      "title": "Abu Dhabi approves Dh6.13 billion housing package for 3,867 Emiratis",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T11:02:53+00:00",
+      "sectors": [],
+      "bilateral_score": 6,
+      "relevance_score": 6
+    },
+    {
+      "id": "1edaad9a5bcb",
+      "title": "Welcome to Al Dhafra: Two new Etihad Rail stations to open up access to Abu Dhabi's desert towns",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/27/etihad-rail-stations-al-dhafra-liwa-madinat-zayed-abu-dhabi/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:09:58+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 5
+    },
+    {
+      "id": "761839a6a0cc",
+      "title": "Eid Al Etihad: Dubai's Kite Beach air show postponed – when and where to see UAE flypasts",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/29/eid-al-etihad-dubais-kite-beach-air-show-postponed-when-and-where-to-see-uae-flypasts/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T07:26:58+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 5
+    },
+    {
+      "id": "d140275d0842",
+      "title": "Emaar Super Cup live: Al Ain vs Shabab Al Ahli",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/football/emaar-super-cup-live-al-ain-vs-shabab-al-ahli-1.500765160",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:50:52+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "6734718e454a",
+      "title": "Ras Al Khaimah bus-truck crash: Indian victims being repatriated as Consulate in Dubai bears expenses",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/ras-al-khaimah-bus-truck-crash-indian-victims-being-repatriated-as-consulate-in-dubai-bears-expenses-1.500765100",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:34:52+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "45df2a7cbfd8",
+      "title": "Etihad Rail bookings open for trips to Liwa and Madinat Zayed",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/etihad-rail-bookings-open-for-trips-to-liwa-and-madinat-zayed/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:45:06+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "66b6ccd162bb",
+      "title": "UAE eases rules for financial free zones to do business on mainland",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/11/29/uae-eases-rules-for-financial-free-zones-to-do-business-on-mainland/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T09:04:00+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "c308f0e01f75",
+      "title": "Abu Dhabi airport's new Smart Corridor brings sci-fi travel a step closer",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/travel/2026/11/29/abu-dhabi-airports-new-smart-corridor-brings-sci-fi-travel-a-step-closer/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T07:10:24+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "b929ad2aac81",
+      "title": "Au Sahara, «la toxicité coloniale continue à vivre et contaminer les territoires»",
+      "summary": "Dans le désert algérien subsistent les ruines et les traces des explosions nucléaires déclenchées par la France entre 1960 et 1966. À Paris, une exposition en reconstitue le paysage radioactif. Le 1er décembre, l’Assemblée examinera une proposition de loi sur l’indemnisation des victimes.",
+      "link": "https://www.mediapart.fr/journal/ecologie/291126/au-sahara-la-toxicite-coloniale-continue-vivre-et-contaminer-les-territoires",
+      "source": "Mediapart",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-11-29T11:27:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "ade222a59a20",
+      "title": "Fujairah reopens road after accident as police urge motorists to follow traffic rules",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/fujairah-reopens-road-after-accident-as-police-urge-motorists-to-follow-traffic-rules/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:30:38+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2321e92d1602",
+      "title": "Dubai Sevens: Cabin maintenance staff fly like Fijians as Tuskers claim Gulf Women’s title",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/2026/11/29/dubai-sevens-cabin-maintenance-staff-fly-like-fijians-as-tuskers-claim-gulf-womens-title/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:20:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d74a43bbe9a4",
+      "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T11:27:33+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9cd4496701de",
+      "title": "Dubai Customs helps foil smuggling of 2.24 million narcotic pills",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/dubai-customs-helps-foil-smuggling-of-224-million-narcotic-pills/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T10:39:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "da3dd62c980b",
+      "title": "Dubai businessman says late payments are leaving SMEs desperate",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/dubai-businessman-says-late-payments-are-leaving-smes-desperate/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T10:31:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "7d4d23c107bd",
+      "title": "Congestion to be reduced as new bridges and ramps open in Dubai",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/congestion-to-be-reduced-as-new-bridges-and-ramps-open-in-dubai/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T09:07:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "6cd063133734",
+      "title": "UAE-based cargo ship briefly seized by armed men in Gulf of Aden",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/11/29/uae-based-cargo-ship-briefly-seized-by-armed-men-in-gulf-of-aden/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T06:54:42+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "a768706e002a",
+      "title": "Fujairah road reopens after four-truck accident, police urge motorists to slow down",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/fujairah/fujairah-road-reopens-after-four-truck-accident-police-urge-motorists-to-slow-down-1.500765182",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T15:26:16+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "eb169fe7ae2d",
+      "title": "UAE President reaffirms support for Palestinians’ right to self-determination",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/government/uae-president-reaffirms-support-for-palestinians-right-to-self-determination-1.500765143",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:37:05+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "154cc64b7ca6",
+      "title": "Abu Dhabi to host UN Water Conference in partnership with Senegal",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-host-un-water-conference-in-partnership-with-senegal-1.500765133",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:26:02+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "46faabd49872",
+      "title": "Planning a UAE National Day getaway? Don't overlook these car essentials",
+      "summary": "",
+      "link": "https://gulfnews.com/best-buys/BestBuys-lifestyle/planning-a-uae-national-day-getaway-dont-overlook-these-car-essentials-1.500763032",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2f9c2c01fc13",
+      "title": "Fujairah road closed after four trucks overturn",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/fujairah-road-closed-after-four-trucks-overturn-1.500765073",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T12:57:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "e95c4344b19d",
+      "title": "UAE to honour fallen heroes on Commemoration Day",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/uae-to-honour-fallen-heroes-on-commemoration-day-1.500765054",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T12:39:57+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9f4c8fb14a9d",
+      "title": "20 teams compete in ICAP padel tournament in Dubai",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/uae-sport/20-teams-compete-in-icap-padel-tournament-in-dubai-1.500765042",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T12:17:36+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d08673cc482f",
+      "title": "UAE's top padel player Fares Al Janahi makes health his No. 1 priority",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/uaes-top-padel-player-fares-al-janahi-makes-health-his-no-1-priority-1.500764003",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T06:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "8f4a76b32d75",
+      "title": "Iraq and Iran discuss border control and crackdown on unofficial crossings",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/iraq-and-iran-discuss-border-control-and-crackdown-on-unofficial-crossings/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T16:02:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "065bb2d8283e",
+      "title": "Sheikh Hamdan visits Joint Aviation Command headquarters to review defence readiness",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/29/sheikh-hamdan-visits-joint-aviation-command-headquarters-to-review-defence-readiness/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T15:49:06+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c74f086a65a7",
+      "title": "Jordan court upholds death sentences for three men over deadly church attack",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T15:21:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "210024b606b0",
+      "title": "Liverpool and Everton share the spoils after entertaining Merseyside derby",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/11/29/liverpool-and-everton-share-the-spoils-after-entertaining-merseyside-derby/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:51:27+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cd17dee8c98d",
+      "title": "Kuwait approves GCC security pact on crime, wanted persons and information sharing",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/11/29/kuwait-approves-gcc-security-pact-on-crime-wanted-persons-and-information-sharing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:49:14+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a8ea6140e85b",
+      "title": "Bahrain battle to tense win over Tuskers in Gulf Men's League final",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/2026/11/29/bahrain-battle-to-tense-win-over-tuskers-in-gulf-mens-league-final/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:47:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1c0598c3f544",
+      "title": "Adam Driver keeps a souvenir from every film set: ‘I either appropriate something legally or I just take it’",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/29/adam-driver-keeps-a-souvenir-from-every-film-set-i-either-appropriate-something-legally-or-i-just-take-it/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:40:58+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "837bcb2d96c9",
+      "title": "A world without Opec: Why the oil market may need to be reinvented",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/11/29/a-world-without-opec-why-the-oil-market-may-need-to-be-reinvented/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:31:28+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7b2766d6f87b",
+      "title": "How Netflix's first Pakistani original series became a diplomatic flashpoint",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/29/netflix-ban-pakistan-india-jo-bachay-hain-sang-samait-lo-fawad-mahira/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T10:18:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "889d21dbf52f",
+      "title": "Iraqi court sentences seven French ISIS members to life in prison",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/11/29/iraqi-court-sentences-seven-french-isis-members-to-life-in-prison/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T09:26:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a3bde1b35aa6",
+      "title": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T08:28:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3416fdc021de",
+      "title": "Iran ‘used Starlink’ against US forces",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/iran-used-starlink-against-us-forces/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T08:20:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "618bf153d458",
+      "title": "Jose Mourinho defends Jude Bellingham after red card in shock Real Madrid defeat",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/11/29/jose-mourinho-defends-jude-bellingham-after-red-card-in-shock-real-madrid-defeat/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T06:31:57+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "602da3ed6c8f",
+      "title": "Middle East latest: Saudi Arabia intercepts Houthi missiles and vows military response",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/29/live-iran-war-houthi-missile-saudi-arabia-al-shuqaiq/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T06:15:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8f0e377af42a",
+      "title": "Agit Kabayel next fight: Dubois, Usyk and five options after bizarre Nelson Hysa stoppage",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/combat-sports/2026/11/29/agit-kabayel-next-fight-dubois-usyk-and-five-options-after-bizarre-nelson-hysa-stoppage/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T06:09:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "964e550940f1",
+      "title": "Manchester United crisis: The shocking stats behind their disastrous season",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/11/29/manchester-united-crisis-the-shocking-stats-behind-their-disastrous-season/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T05:46:07+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2c2f0163a3b0",
+      "title": "Middle East tensions: Iran warns over Hormuz; Saudi Arabia-Houthi trade strikes; Israel eyes coalition talks",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T03:26:42+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b21d00cc3871",
+      "title": "'Magan 99' wins first round of 60ft Burj Al Arab Traditional Dhow Sailing Race",
+      "summary": "&apos;Magan 99&apos; wins first round of 60ft Burj Al Arab Traditional Dhow Sailing Race",
+      "link": "https://gulfnews.com/uae/dubai/magan-99-wins-first-round-of-60ft-burj-al-arab-traditional-dhow-sailing-race-1.500765110",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T15:04:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bf1f76369043",
+      "title": "‘Dad, I’m cold. Let me in’: Syrian man found dead in freezer in Netherlands",
+      "summary": "",
+      "link": "https://gulfnews.com/world/europe/dad-im-cold-let-me-in-syrian-man-found-dead-in-freezer-in-netherlands-1.500765131",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T14:31:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0bfefe20e64a",
+      "title": "Philippine VP Sara Duterte to testify at impeachment trial next week",
+      "summary": "Philippine VP Duterte to testify at impeachment trial",
+      "link": "https://gulfnews.com/world/asia/philippines/philippine-vp-sara-duterte-to-testify-at-impeachment-trial-next-week-1.500765097",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:38:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f2bed495c2b3",
+      "title": "England edge Australia in thriller to take T20 series",
+      "summary": "England douse Marsh&apos;s fireworks to take T20 series over Australia",
+      "link": "https://gulfnews.com/sport/cricket/england-edge-australia-in-thriller-to-take-t20-series-1.500765068",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:27:11+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "27b253c4b5c4",
+      "title": "Iraq sentences seven French nationals to life for joining Islamic State",
+      "summary": "Iraqi court gives 7 French nationals life terms for joining IS",
+      "link": "https://gulfnews.com/world/mena/iraq-sentences-seven-french-nationals-to-life-for-joining-islamic-state-1.500764875",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:11:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e7cd7832eda4",
+      "title": "Bangladesh rescues 317 people from Malaysia-bound boat",
+      "summary": "Bangladesh rescues 317 people from Malaysia-bound boat",
+      "link": "https://gulfnews.com/world/asia/bangladesh-rescues-317-people-from-malaysia-bound-boat-1.500765079",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:10:37+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "448e2f2dc34c",
+      "title": "8,500-year-old settlement discovered in Egypt’s Western Desert",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/8500-year-old-settlement-discovered-in-egypts-western-desert-1.500765060",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T13:09:49+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "36b62318dc2d",
+      "title": "29 Jordanian tourists injured as bus overturns on rain-soaked highway in Syria",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/29-jordanian-tourists-injured-as-bus-overturns-on-rain-soaked-highway-in-syria-1.500765017",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T12:20:26+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "d5494b98cecc",
+      "title": "Nvidia boss Jensen Huang faces US Congress grilling",
+      "summary": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+      "link": "https://gulfnews.com/world/americas/nvidia-boss-jensen-huang-faces-us-congress-grilling-1.500764654",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-29T12:17:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 1
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 3
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 1
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
