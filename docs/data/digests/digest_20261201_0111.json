@@ -1,0 +1,486 @@
+{
+  "generated_at": "2026-12-01T01:11:52.426099+00:00",
+  "generated_at_cet": "2026-12-01 02:11",
+  "total_articles": 32,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "1fbc4f473df4",
+      "title": "Le site rapportera 200 milliards de dollars en 20 ans: le géant pétrolier Eni va investir plus de 50 milliards de dollars pour construire le plus grand terminal GNL flottant au monde au large des côtes argentines",
+      "summary": "Le groupe italien mènera ce projet en partenariat avec les compagnies énergétiques publiques argentine et émiratie, YPF et Adnoc.",
+      "link": "https://www.bfmtv.com/economie/entreprises/energie/le-site-rapportera-200-milliards-de-dollars-en-20-ans-le-geant-petrolier-eni-va-investir-plus-de-50-milliards-de-dollars-pour-construire-le-plus-grand-terminal-gnl-flottant-au-monde-au-large-des-cotes-argentines_AV-202611300672.html",
+      "source": "BFM Business",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-11-30T17:12:03+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 5
+    },
+    {
+      "id": "a4cd971875f6",
+      "title": "Adnoc's XRG moves ahead with $51 billion Argentina LNG project",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/11/30/adnocs-xrg-moves-ahead-with-51-billion-argentina-lng-project/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T15:57:37+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 4
+    },
+    {
+      "id": "841113a3362f",
+      "title": "Sheikha Bodour Al Qasimi among five Emiratis longlisted for Sheikh Zayed Book Award",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/11/30/sheikha-bodour-al-qasimi-among-five-emiratis-longlisted-for-sheikh-zayed-book-award/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:49:26+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "66a9dd668c4e",
+      "title": "Bank of Palestine’s global unit to offer banking services from ADGM next year",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/banking/2026/11/30/bank-of-palestines-global-unit-to-offer-banking-services-from-adgm-next-year/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:14:27+00:00",
+      "sectors": [
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "51b328d10043",
+      "title": "A RTL, un directeur adjoint de la rédaction mis en cause pour des propos sexistes et des gestes inappropriés",
+      "summary": "Des journalistes de la station de radio racontent au « Monde » avoir subi ou avoir été témoins de faits qui se seraient déroulés durant plusieurs années. Le dirigeant concerné conteste formellement.",
+      "link": "https://www.lemonde.fr/economie/article/2026/11/30/des-temoignages-de-jeunes-femmes-reporters-mettent-en-cause-un-directeur-adjoint-de-la-redaction-de-rtl_6816660_3234.html",
+      "source": "Le Monde Economie",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-11-30T16:49:59+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5ce0e9ae002a",
+      "title": "UAE remembers its fallen heroes on Commemoration Day",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/30/uae-remembers-its-fallen-heroes-on-commemoration-day/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:38:44+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "88012ae2c713",
+      "title": "Dubai tenants can now pay rent monthly while landlords are paid up front",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/30/dubai-tenants-can-now-pay-rent-monthly-while-landlords-are-paid-upfront/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:16:40+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "33041d22f8ad",
+      "title": "Marks & Spencer opens its largest international food hall in Dubai",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/2026/11/30/marks-spencer-opens-its-largest-international-food-hall-in-dubai/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:10:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2aaf8aa73d6b",
+      "title": "UAE and Japan seek to strengthen bilateral ties",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/11/30/uae-and-japan-seek-to-strengthen-bilateral-ties/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T12:52:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "40e1f7ac1ccd",
+      "title": "Cartoon for December 1, 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/01/spain-election-eu-european-union-far-right-vox-pedro-sanchez/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-01T00:01:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5cf4f4c3c6db",
+      "title": "Judges pauses firing squad execution of Fort Hood gunman",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/11/30/fort-hood-shooter-execution-stopped/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T23:58:23+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a7e295820bed",
+      "title": "UN Secretary General race: Grynspan stays ahead in 10th straw poll and Nusseibeh gains veto-power backing",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T22:44:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2dbf3a28f260",
+      "title": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T18:58:33+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2e7740828f4b",
+      "title": "Key players in Eisenkot's push to form new Israeli government this week",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T18:39:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9987700568b0",
+      "title": "Morocco, Kosovo and Albania agree to contribute troops to Gaza International Stabilisation Force",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T18:20:22+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "65cd15c51549",
+      "title": "Tehran plans daily power cuts as Iran faces energy shortages",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/tehran-plans-daily-power-cuts-as-iran-faces-energy-shortages/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T17:36:28+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "96c1c2384ce7",
+      "title": "Sheikh Hamdan visits JA Sports and Shooting Club after Dh400m redevelopment",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/30/sheikh-hamdan-visits-ja-sports-and-shooting-club-after-dh400m-redevelopment/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T17:26:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "d67672b72976",
+      "title": "El Sisi 'pained' by Cairo road tragedy but rules out fuel tanker restrictions",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/el-sisi-pained-by-cairo-road-tragedy-but-rules-out-fuel-tanker-restrictions/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T17:13:05+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "fe6a2c22e849",
+      "title": "Jordanian student arrested over alleged terror threat to German Christmas market",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/jordanian-student-arrested-over-alleged-terror-threat-to-german-christmas-market/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T17:01:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "95eba361a1c2",
+      "title": "Journey to another planet: Passenger rail service extends to Al Dhafra Region",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/11/30/etihad-rail-al-dhafra-liwa/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:55:35+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8637bdd6cb5a",
+      "title": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/11/30/ai-regulation-anthropic-amodei-claude-update/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:54:09+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bcbfeb9cd1e6",
+      "title": "Iran overhauls intelligence ministry on Mojtaba Khamenei's orders",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/iran-overhauls-intelligence-ministry-on-mojtaba-khameneis-orders/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:49:50+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5f48b2d22423",
+      "title": "Lebanon arrests former Assad adviser wanted over 2013 chemical attacks",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/lebanon-arrests-former-assad-adviser-wanted-over-2013-chemical-attacks/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:48:42+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "764869b0c0e7",
+      "title": "Mauricio Pochettino insists there are signs of light at Man United: 'I promise we are improving'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/2026/11/30/mauricio-pochettino-insists-there-are-signs-of-light-at-man-united-i-promise-we-are-improving/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:18:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1285d85d3982",
+      "title": "Sarkozy’s five-year jail term over Libya funding scandal upheld by appeals court",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/sarkozys-five-year-jail-term-over-libya-funding-scandal-upheld-by-appeals-court/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T16:12:19+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6916d15ad087",
+      "title": "Trump urges Israel to hold off on Iran strikes until government formed",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T15:55:42+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e04daac759ae",
+      "title": "Iraq denies considering suspending Opec membership",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T14:34:22+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e604e7e18145",
+      "title": "Commemoration Day: A tribute to those who gave their lives serving the homeland",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/editorial/2026/11/30/uae-commemoration-day-martyrs-day/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T14:30:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6fb1bc4f8c2d",
+      "title": "Mira is a milestone, but what will the next chapter of our digital lives look like?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/11/30/artificial-intelligence-mira-ai-agent-uae-pass-smartdubai-tamm/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5333934721e8",
+      "title": "Sanchez defeat removes one of Europe's most ardent Palestine supporters",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/europe/2026/11/30/sanchez-defeat-removes-one-of-europes-most-ardent-palestine-supporters/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:38:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0a815834a149",
+      "title": "Iran's Bank Sepah closes UK arm after sanctions pressure",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/11/30/irans-bank-sepah-closes-uk-arm-after-sanctions-pressure/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T13:12:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a228e609fb21",
+      "title": "Iraqi government panel urges legal action against Kurdish officials over alleged oil smuggling",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/11/30/iraqi-government-panel-urges-legal-action-against-kurdish-officials-over-alleged-oil-smuggling/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-30T12:49:31+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 2
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 1
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 0
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 0
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 1
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T20:25:00.099645+00:00",
-  "generated_at_cet": "2026-11-30 21:25",
-  "total_articles": 44,
+  "generated_at": "2026-12-01T01:11:52.426099+00:00",
+  "generated_at_cet": "2026-12-01 02:11",
+  "total_articles": 32,
   "sources_fetched": 26,
   "articles": [
     {
@@ -56,19 +56,6 @@
       "relevance_score": 4
     },
     {
-      "id": "bf970ede9f02",
-      "title": "600-vehicle parade to mark UAE's National Month in Downtown Dubai",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/600-vehicle-parade-to-mark-uaes-national-month-in-downtown-dubai-1.500766743",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T18:49:57+00:00",
-      "sectors": [],
-      "bilateral_score": 4,
-      "relevance_score": 4
-    },
-    {
       "id": "66a9dd668c4e",
       "title": "Bank of Palestine’s global unit to offer banking services from ADGM next year",
       "summary": "",
@@ -81,25 +68,6 @@
         {
           "id": "fintech",
           "label": "Fintech",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 2,
-      "relevance_score": 3
-    },
-    {
-      "id": "b986f852c2e8",
-      "title": "UAE uses AI to cut industrial transactions from five days to five minutes",
-      "summary": "",
-      "link": "https://gulfnews.com/business/uae-uses-ai-to-cut-industrial-transactions-from-five-days-to-five-minutes-1.500766766",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T19:30:11+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
           "score": 1
         }
       ],
@@ -172,75 +140,49 @@
       "relevance_score": 2
     },
     {
-      "id": "832f117c2328",
-      "title": "Abu Dhabi Grand Prix: F1 boss Stefano Domenicali on why they were determined to race in the Gulf",
+      "id": "40e1f7ac1ccd",
+      "title": "Cartoon for December 1, 2026",
       "summary": "",
-      "link": "https://www.thenationalnews.com/sport/f1/2026/11/30/abu-dhabi-grand-prix-f1-boss-stefano-domenicali-on-why-they-were-determined-to-race-in-the-gulf/",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/01/spain-election-eu-european-union-far-right-vox-pedro-sanchez/",
       "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-11-30T12:34:11+00:00",
+      "published": "2026-12-01T00:01:00+00:00",
       "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
-      "id": "3a82a3edbe72",
-      "title": "UAE delays plan to charge businesses fees for playing copyrighted music",
+      "id": "5cf4f4c3c6db",
+      "title": "Judges pauses firing squad execution of Fort Hood gunman",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/uae/2026/11/30/uae-delays-plan-to-charge-businesses-fees-for-playing-copyrighted-music/",
+      "link": "https://www.thenationalnews.com/news/us/2026/11/30/fort-hood-shooter-execution-stopped/",
       "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-11-30T12:17:40+00:00",
+      "published": "2026-11-30T23:58:23+00:00",
       "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
-      "id": "beb102e9686d",
-      "title": "Eid Al Etihad: Dubai announces three days of free public parking",
+      "id": "a7e295820bed",
+      "title": "UN Secretary General race: Grynspan stays ahead in 10th straw poll and Nusseibeh gains veto-power backing",
       "summary": "",
-      "link": "https://gulfnews.com/living-in-uae/transport/eid-al-etihad-dubai-announces-three-days-of-free-public-parking-1.500766723",
-      "source": "Gulf News",
+      "link": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/",
+      "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-11-30T17:55:39+00:00",
+      "published": "2026-11-30T22:44:02+00:00",
       "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
-      "id": "876dab81b00d",
-      "title": "UAE speed limits: Federal Traffic Council discusses potential changes",
-      "summary": "",
-      "link": "https://gulfnews.com/living-in-uae/transport/uae-speed-limits-federal-traffic-council-discusses-potential-changes-1.500766631",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T16:37:38+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "572e0e18b130",
-      "title": "Middle East conflict: What UAE residents should know this evening, November 30, 2026",
-      "summary": "",
-      "link": "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-should-know-this-evening-november-30-2026-1.500766525",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T14:48:12+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "0768abd5575b",
+      "id": "2dbf3a28f260",
       "title": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
       "summary": "",
-      "link": "https://www.thenationalnews.com/future/2026/11/30/huang-gtc-congress-hearing-testimony-washington/",
+      "link": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
       "source": "The National",
       "source_lang": "en",
       "category": "uae",
@@ -315,8 +257,8 @@
       "relevance_score": 1
     },
     {
-      "id": "54f9d9d2bfc3",
-      "title": "Jordanian student reportedly arrested over alleged terror threat to German Christmas market",
+      "id": "fe6a2c22e849",
+      "title": "Jordanian student arrested over alleged terror threat to German Christmas market",
       "summary": "",
       "link": "https://www.thenationalnews.com/news/europe/2026/11/30/jordanian-student-arrested-over-alleged-terror-threat-to-german-christmas-market/",
       "source": "The National",
@@ -501,110 +443,6 @@
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
-    },
-    {
-      "id": "7948e772f0e0",
-      "title": "How Pakistani hit song Alfaaz went global and inspired DJ Alan Walker",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/11/30/how-pakistani-hit-song-alfaaz-went-global-and-inspired-dj-alan-walker/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T12:05:18+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "c0cf9db158a2",
-      "title": "Middle East conflict: Trump urges Israel to hold off Iran strikes as Tehran warns US against renewed attacks",
-      "summary": "",
-      "link": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T02:50:55+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "3b0b1f92a1a7",
-      "title": "Nvidia's Jensen Huang faces Congress: three big questions",
-      "summary": "Nvidia&apos;s Jensen Huang faces Congress: three big questions",
-      "link": "https://gulfnews.com/world/americas/nvidias-jensen-huang-faces-congress-three-big-questions-1.500766762",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T19:43:16+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "64443b49294b",
-      "title": "Yas Marina brings four days of cars, art and entertainment for Race Weekend",
-      "summary": "",
-      "link": "https://gulfnews.com/sport/motorsport/yas-marina-brings-four-days-of-cars-art-and-entertainment-for-race-weekend-1.500766759",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T19:14:57+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "e0ae84ff5ba4",
-      "title": "Man held after security scare shuts German Christmas market",
-      "summary": "Man held after security scare shuts German Christmas market",
-      "link": "https://gulfnews.com/world/europe/man-held-after-security-scare-shuts-german-christmas-market-1.500766731",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T18:26:27+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "f8b62f6cb547",
-      "title": "Kuwait announces 2027 Hajj health requirements, lists medical conditions that could prevent travel",
-      "summary": "",
-      "link": "https://gulfnews.com/world/gulf/kuwait/kuwait-announces-2027-hajj-health-requirements-lists-medical-conditions-that-could-prevent-travel-1.500766646",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T18:01:35+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "dfaf2542ee7d",
-      "title": "LA residents are under an evacuation warning ahead of a powerful storm",
-      "summary": "LA residents are under an evacuation warning ahead of a powerful storm",
-      "link": "https://gulfnews.com/world/americas/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm-1.500766603",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T17:19:43+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "497bca5ae59c",
-      "title": "Watch: Uganda President orders bodyguard to chase and kill a fly during public event",
-      "summary": "",
-      "link": "https://gulfnews.com/world/africa/watch-uganda-president-orders-bodyguard-to-chase-and-kill-a-fly-during-public-event-1.500766656",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-11-30T16:45:20+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
     }
   ],
   "sector_summary": {
@@ -614,7 +452,7 @@
     },
     "ai_tech": {
       "label": "AI & New Technologies",
-      "count": 2
+      "count": 1
     },
     "climate": {
       "label": "Climate Transition",
