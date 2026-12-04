@@ -1,0 +1,610 @@
+{
+  "generated_at": "2026-12-04T20:22:29.648084+00:00",
+  "generated_at_cet": "2026-12-04 21:22",
+  "total_articles": 42,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "248a6bc5c340",
+      "title": "UAE President Sheikh Mohamed receives Bahrain Crown Prince in Abu Dhabi",
+      "summary": "UAE President receives Crown Prince of Bahrain",
+      "link": "https://gulfnews.com/uae/government/uae-president-sheikh-mohamed-receives-bahrain-crown-prince-in-abu-dhabi-1.500771785",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T19:40:20+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "fb93c566cb11",
+      "title": "Pioneering AI: How the UAE is shaping the future of technology",
+      "summary": "",
+      "link": "https://gulfnews.com/gn-focus/pioneering-ai-how-the-uae-is-shaping-the-future-of-technology-1.500768696",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-02T08:57:01+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "9753ad61f865",
+      "title": "France Inter : chanter la mort de Bardella et Maréchal ne constitue pas un manquement pour l’Arcom",
+      "summary": "En janvier dernier, l’humoriste Camille Lorente avait imaginé sur France Inter une comédie musicale dans laquelle Jordan Bardella et Marion Maréchal succombaient à la variole. L’Arcom n’a relevé aucun manquement, mais la séquence a été transmise au comité d’éthique de Radio France.",
+      "link": "https://www.lejdd.fr/Societe/france-inter-chanter-la-mort-de-bardella-et-marechal-ne-constitue-pas-un-manquement-pour-larcom-190443",
+      "source": "Le JDD",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-04T15:01:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "1b7ca087a60a",
+      "title": "Jennifer Lopez enters her ‘happy era’ at Abu Dhabi Grand Prix concert",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/04/jennifer-lopez-enters-her-happy-era-at-abu-dhabi-grand-prix-concert/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:45:51+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c7d77cd8b09f",
+      "title": "Arabic word of the week: How 'marsa' is linked to the Abu Dhabi Grand Prix",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/04/learn-arabic-marsa-harbour-abu-dhabi-grand-prix/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:50:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c9043b2c0757",
+      "title": "Pictures of the week: From a haka at Dubai Sevens to Kings of Leon at the Grand Prix concerts",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/pictures-of-the-week-from-a-haka-at-dubai-sevens-to-kings-of-leon-at-the-grand-prix-concerts/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:45:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "261d0195d1eb",
+      "title": "Inside Sotheby's Abu Dhabi exhibition, where artworks are brought into conversation",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:58:25+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "97ef16aa93cb",
+      "title": "Back from the brink: How the UAE's Arabian oryx have begun to flourish once more",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/back-from-the-brink-how-the-uaes-arabian-oryx-have-begun-to-flourish-once-more/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:50:22+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "63311409f234",
+      "title": "Indian construction worker wins car during UAE Eid Al Etihad celebration",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/indian-construction-worker-wins-car-during-uae-eid-al-etihad-celebration/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:39:37+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9ad7b09d2548",
+      "title": "Highlights from Abu Dhabi Grand Prix 2026 Family Friday as young fans find their own fun",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/2026/12/04/highlights-from-abu-dhabi-grand-prix-2026-family-friday-as-young-fans-find-their-own-fun/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:21:26+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "8c6acb76aadc",
+      "title": "Dubai announces traffic diversion on Al Wasl Road from December 5",
+      "summary": "",
+      "link": "https://gulfnews.com/living-in-uae/transport/dubai-announces-traffic-diversion-on-al-wasl-road-from-december-5-1.500771771",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:59:23+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "464a1803b6ff",
+      "title": "Abu Dhabi Securities Exchange plans to introduce 24-hour trading from 2027",
+      "summary": "",
+      "link": "https://gulfnews.com/business/abu-dhabi-securities-exchange-plans-to-introduce-24-hour-trading-from-2027-1.500771757",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:29:47+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "7191c73c97fa",
+      "title": "UAE adds five billionaires in 2026, combined wealth rises 47% to $248 billion",
+      "summary": "",
+      "link": "https://gulfnews.com/business/markets/uae-adds-five-billionaires-in-2026-combined-wealth-rises-47-to-248-billion-1.500771602",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T16:26:15+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "cd2cfc852227",
+      "title": "Sharjah court orders closure of firm drowning in Dh2.6m debt",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/sharjah/sharjah-court-orders-closure-of-firm-drowning-in-dh26m-debt-1.500771429",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T16:22:48+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "428a1de26bff",
+      "title": "Middle East war: 10 things UAE residents need to know tonight, December 4",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-war-10-things-uae-residents-need-to-know-tonight-december-4-1.500771648",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T16:14:06+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "95aa876d7704",
+      "title": "No direction home: How can we stop GPS jamming?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/04/gps-jamming-map-trustpoint-spoofing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T19:26:08+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "68cbdfc43167",
+      "title": "John Bolton, Trump adviser turned critic, gets six months in prison in classified documents case",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/04/john-bolton-sentencing-trump/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:50:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "51ec50ec989c",
+      "title": "Christine Lagarde elected as next World Economic Forum chair",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/04/christine-lagarde-elected-as-world-economic-forum-chair/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:32:41+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "88211520205f",
+      "title": "France proposes plan to keep peacekeepers in Lebanon, days before Unifil's mandate expires",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/france-proposes-plan-to-keep-peacekeepers-in-lebanon-days-before-unifils-mandate-expires/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:12:24+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1d2d5de126d3",
+      "title": "Cartoon for December 5, 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/04/syria-us-military-aid-donald-trump-ahmad-al-shara/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:52:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "61693623fba7",
+      "title": "Money & Me: ‘I don’t think real estate is a safe investment after my family lost land in Iraq war’",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/money/2026/12/04/money-me-i-dont-think-real-estate-is-a-safe-investment-after-my-family-lost-land-in-iraq-war/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:50:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9537cd3fde44",
+      "title": "Voltron: Everything we know about Henry Cavill's live-action film",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/04/voltron-everything-we-know-about-henry-cavills-live-action-film/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:50:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "07e8cedd1888",
+      "title": "Aldabaran Alain Ducasse review: A taste of the French Riviera high above Rabat",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/food/2026/12/04/aldabaran-alain-ducasse-review-waldorf-rabat-sale/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:50:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "75108567a1f3",
+      "title": "Elaf's journey from singing in secret growing up in Iraq to the world stage",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/04/from-singing-in-secret-to-the-world-stage-the-rise-of-iraqi-singer-elaf/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:49:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8e51bda08460",
+      "title": "You can buy a satellite. You can’t buy a space industry",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/04/uae-space-agency-indigenous-mars-hope-probe/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:49:00+00:00",
+      "sectors": [
+        {
+          "id": "space",
+          "label": "Space",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2a6fbd030625",
+      "title": "‘You’re not my dad!’: What becoming a stepfather has taught me about parenting",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/2026/12/04/youre-not-my-dad-what-becoming-a-stepfather-has-taught-me-about-parenting/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:49:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b6200fe27852",
+      "title": "A voyage into Nubian life along the Nile in Aswan",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/travel/2026/12/04/a-voyage-into-nubian-life-along-the-nile-in-aswan/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:49:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "32ca4296d92d",
+      "title": "How scam centres snare workers from around world to target victims with familiar accent",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/how-scam-centres-snare-workers-from-around-world-to-target-victims-with-familiar-accent/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:49:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "40e7011131fb",
+      "title": "President Sheikh Mohamed holds talks with President of Marshall Islands",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/president-sheikh-mohamed-holds-talks-with-president-of-marshall-islands/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:39:33+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6b4203469a1d",
+      "title": "King Charles leads push against 'misuse' of AI technology",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/04/king-charles-leads-push-against-misuse-of-ai-technology/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:27:36+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "02fc11de922a",
+      "title": "Israeli military says it 'eliminated' six armed men in southern Syria",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T17:25:57+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "16d0d8744fea",
+      "title": "British-Iranian national denies offering ⁠to help Tehran’s spies in UK",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/04/british-iranian-national-denies-offering-to-help-tehrans-spies-in-uk/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T16:14:24+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "550d26837427",
+      "title": "Jebel Jais attractions to reopen after nearly a year",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/uae-ras-al-khaimah-jebel-jais-reopen-entrance-fee/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T15:59:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c09a6f1941e8",
+      "title": "Paris summit puts Russian ships on notice of boardings as far as the Arabian Sea",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/paris-summit-puts-russian-ships-on-notice-of-boardings-as-far-as-the-arabian-sea/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:03:38+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7d7ad117ae19",
+      "title": "Is Kimi Antonelli a generational talent? Not yet says his Mercedes F1 boss Toto Wolff",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/04/is-kimi-antonelli-a-generational-talent-not-yet-says-his-mercedes-f1-boss-toto-wolff/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:51:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "aad010d32e58",
+      "title": "World Bank chief says focus is on countering projected youth employment gap in emerging markets",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/world-bank-chief-says-focus-is-on-countering-projected-youth-employment-gap-in-emerging-markets/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:07:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a0b9abb3a1b9",
+      "title": "'I'm a bit nice': Isack Hadjar on what he's learnt from Max Verstappen at Red Bull",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/04/im-a-bit-nice-isack-hadjar-on-lessons-learnt-from-his-year-as-max-verstappens-red-bull-teammate/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T11:31:12+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "718d8051f41f",
+      "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/live-iran-war-strait-of-hormuz/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T11:04:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8bfe5ebc944d",
+      "title": "Middle East conflict: US says it destroyed Iranian mine-laying drone in Strait of Hormuz",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:25:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8b988340b1ad",
+      "title": "Former Trump national security adviser John Bolton sentenced to six months in prison",
+      "summary": "",
+      "link": "https://gulfnews.com/world/americas/former-trump-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-1.500771787",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T19:35:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bb5f350cda6a",
+      "title": "Outgoing ECB president Christine Lagarde named next World Economic Forum chair",
+      "summary": "",
+      "link": "https://gulfnews.com/business/banking/outgoing-ecb-president-christine-lagarde-named-next-world-economic-forum-chair-1.500771780",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T19:22:23+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3598613bd31f",
+      "title": "Mother kills three-year-old daughter, dismembers body and hides remains in water tank",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/mother-kills-three-year-old-daughter-dismembers-body-and-hides-remains-in-water-tank-1.500771653",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T16:27:34+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 2
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 0
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 0
+    },
+    "space": {
+      "label": "Space",
+      "count": 1
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
