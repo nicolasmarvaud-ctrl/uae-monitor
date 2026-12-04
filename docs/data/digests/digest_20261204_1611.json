@@ -1,0 +1,775 @@
+{
+  "generated_at": "2026-12-04T16:11:16.713095+00:00",
+  "generated_at_cet": "2026-12-04 17:11",
+  "total_articles": 53,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "e5fe8ab825e3",
+      "title": "Syria's navy chief dies in Saudi Arabia, Bitcoin slides amid AI fears and flydubai resumes Tel Aviv flights",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/04/syrias-navy-chief-dies-in-saudi-arabia-bitcoin-slides-amid-ai-fears-and-flydubai-resumes-tel-aviv-flights/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T05:41:39+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        },
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        },
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 7
+    },
+    {
+      "id": "e7f7cc79262c",
+      "title": "Formula 1 Abu Dhabi Grand Prix 2026 is driving sustainability and community impact",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/formula-1-abu-dhabi-grand-prix-2026-is-driving-sustainability-and-community-impact-1.500771367",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:07:44+00:00",
+      "sectors": [
+        {
+          "id": "climate",
+          "label": "Climate Transition",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "9753ad61f865",
+      "title": "France Inter : chanter la mort de Bardella et Maréchal ne constitue pas un manquement pour l’Arcom",
+      "summary": "En janvier dernier, l’humoriste Camille Lorente avait imaginé sur France Inter une comédie musicale dans laquelle Jordan Bardella et Marion Maréchal succombaient à la variole. L’Arcom n’a relevé aucun manquement, mais la séquence a été transmise au comité d’éthique de Radio France.",
+      "link": "https://www.lejdd.fr/Societe/france-inter-chanter-la-mort-de-bardella-et-marechal-ne-constitue-pas-un-manquement-pour-larcom-190443",
+      "source": "Le JDD",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-04T15:01:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "261d0195d1eb",
+      "title": "Inside Sotheby's Abu Dhabi exhibition, where artworks are brought into conversation",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:58:25+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "97ef16aa93cb",
+      "title": "Back from the brink: How the UAE's Arabian oryx have begun to flourish once more",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/back-from-the-brink-how-the-uaes-arabian-oryx-have-begun-to-flourish-once-more/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:50:22+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "63311409f234",
+      "title": "Indian construction worker wins car during UAE Eid Al Etihad celebration",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/indian-construction-worker-wins-car-during-uae-eid-al-etihad-celebration/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:39:37+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9ad7b09d2548",
+      "title": "Highlights from Abu Dhabi Grand Prix 2026 Family Friday as young fans find their own fun",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/2026/12/04/highlights-from-abu-dhabi-grand-prix-2026-family-friday-as-young-fans-find-their-own-fun/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:21:26+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2765430aab68",
+      "title": "Dubai Police impound driver's car after noisy stunt in residential area",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/dubai-police-impounds-car-after-driver-performs-burnout-in-residential-area/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T09:31:36+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "90570b568f63",
+      "title": "Kings of Leon return to Abu Dhabi Grand Prix: 'Thank you for having us back'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/04/review-kings-of-leon-abu-dhabi-grand-prix-concert/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T08:31:13+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "00c44ddd5565",
+      "title": "Indian woman embraces random numbers and wins UAE's Dh25m Big Ticket jackpot",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/uae-big-ticket-jackpot-lucky-numbers/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T06:22:47+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b70342da1fd7",
+      "title": "Emirati artist Farah Al Qasimi wins Art Basel Gold Award",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/art-design/2026/12/04/emirati-artist-farah-al-qasimi-wins-art-basel-gold-award/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T04:00:33+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9228d38f6424",
+      "title": "Five years after the UAE’s weekend change, hindsight tells a quieter story",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/04/uae-weekend-change-anniversary-friday-saturday-sunday-pandemic/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "ca4cb39b5413",
+      "title": "Khuzaima Tanveer reiterates sole focus is UAE not Pakistan after glowing endorsement from Fakhar Zaman",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/04/khuzaima-tanveer-reiterates-sole-focus-is-uae-not-pakistan-after-glowing-endorsement-from-fakhar-zaman/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "bf20e032e840",
+      "title": "UAE weather alerts: Rain and thunder across country on Friday",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/uae-weather-rain-thunder/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:34:52+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "cc035c1ff108",
+      "title": "Max Verstappen leads FP1, but Lando Norris steals the show in FP2 at Abu Dhabi Grand Prix",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/max-verstappen-leads-fp1-but-lando-norris-steals-the-show-in-fp2-at-abu-dhabi-grand-prix-1.500771585",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T15:00:39+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2a8447fc478c",
+      "title": "UAE honours 300,000 workers with Eid Al Etihad celebrations",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/people/uae-honours-300000-workers-with-eid-al-etihad-celebrations-1.500771562",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:44:51+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b72ecaaaa9d9",
+      "title": "AI comedians and virtual singers: How artificial intelligence is reshaping entertainment in China",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/ai-comedians-and-virtual-singers-how-artificial-intelligence-is-reshaping-entertainment-in-china-1.500771534",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:26:49+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "5a65a4307592",
+      "title": "UAE marks International Volunteer Day with 2.78 million volunteer hours",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/uae-marks-international-volunteer-day-with-278-million-volunteer-hours-1.500771474",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T13:25:22+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "6f17611027e3",
+      "title": "Dubai unveils 2027 retail calendar with 19 festivals and events",
+      "summary": "",
+      "link": "https://gulfnews.com/business/retail/dubai-unveils-2027-retail-calendar-with-19-festivals-and-events-1.500771435",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T13:05:23+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "be106929a119",
+      "title": "Ras Al Khaimah bus-truck crash: Indian expat’s days of silent struggle after cousin’s death",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/ras-al-khaimah-bus-truck-crash-indian-expats-days-of-silent-struggle-after-cousins-death-1.500771399",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:51:23+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b6726b69465b",
+      "title": "UAE offers condolences to Syria over deaths of army officers during naval exercise",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/uae-offers-condolences-to-syria-over-deaths-of-army-officers-during-naval-exercise-1.500771368",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:15:40+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "550d26837427",
+      "title": "Jebel Jais attractions to reopen after nearly a year",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/04/uae-ras-al-khaimah-jebel-jais-reopen-entrance-fee/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T15:59:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c09a6f1941e8",
+      "title": "Paris summit puts Russian ships on notice of boardings as far as the Arabian Sea",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/paris-summit-puts-russian-ships-on-notice-of-boardings-as-far-as-the-arabian-sea/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:03:38+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7d7ad117ae19",
+      "title": "Is Kimi Antonelli a generational talent? Not yet says his Mercedes F1 boss Toto Wolff",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/04/is-kimi-antonelli-a-generational-talent-not-yet-says-his-mercedes-f1-boss-toto-wolff/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:51:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "aad010d32e58",
+      "title": "World Bank chief says focus is on countering projected youth employment gap in emerging markets",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/world-bank-chief-says-focus-is-on-countering-projected-youth-employment-gap-in-emerging-markets/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:07:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a0b9abb3a1b9",
+      "title": "'I'm a bit nice': Isack Hadjar on what he's learnt from Max Verstappen at Red Bull",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/04/im-a-bit-nice-isack-hadjar-on-lessons-learnt-from-his-year-as-max-verstappens-red-bull-teammate/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T11:31:12+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "718d8051f41f",
+      "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/live-iran-war-strait-of-hormuz/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T11:04:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f419c0e5d7c8",
+      "title": "Five killed in incident at Russian nuclear research centre",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T10:32:11+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cc35d9bcdc59",
+      "title": "News quiz of the week: December 4, 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/04/news-quiz-of-the-week-december-4-2026/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T09:38:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3e2dbc581610",
+      "title": "Security forces on Beirut's streets after Hezbollah calls for ‘day of anger’",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T08:56:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bd6ff9d0049f",
+      "title": "Five Pakistani dramas to watch after Netflix’s All the Love Our Hearts Carry",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/04/series-like-jo-bachay-hain-sang-samait-lo-netflix/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T08:56:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "87166ebdc79b",
+      "title": "Why is Netflix's Fawad Khan series not available in India?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/04/why-is-netflixs-fawad-khan-series-not-available-in-india/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T08:17:10+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ca75a5e100f7",
+      "title": "About 500 International Stabilisation Force troops could be sent to Gaza by February, says commander",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/about-500-international-stabilisation-force-troops-could-be-sent-to-gaza-by-february-says-commander/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T07:56:50+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b62df4f20627",
+      "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T07:45:50+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7b2650451a3d",
+      "title": "Thousands of Iraqis respond to Al Zaidi and Al Sadr call for unified prayer in Baghdad against corruption",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/04/iraqs-al-zaidi-and-al-sadr-rally-supporters-for-unified-baghdad-prayer-against-corruption/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T07:31:44+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "661e9dcd0cd6",
+      "title": "Saudi Pro League: Al Hilal go five points clear of Cristiano Ronaldo's Al Nassr",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/04/saudi-pro-league-al-hilal-go-five-points-clear-of-cristiano-ronaldos-al-nassr/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:34:33+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5864de6e4f68",
+      "title": "Premier League predictions: Manchester United to finally taste victory, Arsenal edge North London derby",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/04/premier-league-predictions-manchester-united-to-finally-taste-victory-arsenal-edge-north-london-derby/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:09:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "afdfaa47bb7f",
+      "title": "Why high global bond yields are not a threat to stocks",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/money/2026/12/04/why-high-global-yields-are-not-a-threat-to-stocks/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1dd011fc6b5a",
+      "title": "Syria cannot wait for a final reckoning on justice to move forward",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/editorial/2026/12/04/syria-justice-assad-trial/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "faa5fb77d0ff",
+      "title": "Middle East tensions: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T03:25:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3de58204a7b5",
+      "title": "Duterte ICC trial: Five things we learned from the first week in court",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/philippines/duterte-icc-trial-five-things-we-learned-from-the-first-week-in-court-1.500771569",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:51:43+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "52169ba4cf4f",
+      "title": "Sanju Samson dropped from India hours after golden duck in Syed Mushtaq Ali Trophy",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/cricket/sanju-samson-dropped-from-india-hours-after-golden-duck-in-syed-mushtaq-ali-trophy-1.500771527",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:10:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2d858249bdc6",
+      "title": "Céline Dion announces two London concerts in July 2027, her first UK shows in eight years",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/music/c%C3%A9line-dion-announces-two-london-concerts-in-july-2027-her-first-uk-shows-in-eight-years-1.500771475",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:06:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0c1820f01f5c",
+      "title": "Tamil Nadu CM Joseph Vijay shares heartwarming moment with child dressed as Lord Shiva",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/india/tamil-nadu-cm-joseph-vijay-shares-heartwarming-moment-with-child-dressed-as-lord-shiva-1.500771517",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T14:00:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "33ed6097beb2",
+      "title": "Sachin Tendulkar and wife Anjali meet Sharad Pawar at Mumbai hospital, enquire about his health",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/cricket/sachin-tendulkar-and-wife-anjali-meet-sharad-pawar-at-mumbai-hospital-enquire-about-his-health-1.500771499",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T13:44:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6f5eac5e5fde",
+      "title": "King Charles III and tech leaders unveil 10 principles to tackle existential risks of AI",
+      "summary": "",
+      "link": "https://gulfnews.com/world/europe/king-charles-iii-and-tech-leaders-unveil-10-principles-to-tackle-existential-risks-of-ai-1.500771469",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T13:15:40+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2587f0e3203f",
+      "title": "Carry less, look sharper: 5 best men's card holder wallets to grab on",
+      "summary": "",
+      "link": "https://gulfnews.com/best-buys/BestBuys-lifestyle/carry-less-look-sharper-5-best-mens-card-holder-wallets-to-grab-on-1.500767079",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T13:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4e2216169641",
+      "title": "Pakistani drama Dar-e-Nijaat hits 2 billion YouTube views, nearly 1 billion from India",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/pakistani-drama-dar-e-nijaat-hits-2-billion-youtube-views-nearly-1-billion-from-india-1.500771445",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:56:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "d307c42a63f4",
+      "title": "Bengaluru policeman suspended for dragging woman by hair in bank",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/india/bengaluru-policeman-suspended-for-dragging-woman-by-hair-in-bank-1.500771383",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:15:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "02d3bff7b569",
+      "title": "5 killed in deadly fire at Russian nuclear centre",
+      "summary": "",
+      "link": "https://gulfnews.com/world/europe/5-killed-in-deadly-fire-at-russian-nuclear-centre-1.500771372",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:09:21+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b75473c2bd0b",
+      "title": "Your wardrobe is only as good as your iron: 4 picks worth buying",
+      "summary": "",
+      "link": "https://gulfnews.com/best-buys/home-and-kitchen/your-wardrobe-is-only-as-good-as-your-iron-4-picks-worth-buying-1.500765181",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T12:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "97a3dbd21b2e",
+      "title": "Why Lewis Capaldi was the perfect start to Grand Prix weekend",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/music/why-lewis-capaldi-was-the-perfect-start-to-grand-prix-weekend-1.500770927",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T05:20:56+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a3ef75968e49",
+      "title": "Save up to 40 per cent on select ASUS Copilot+PC laptops this National Day",
+      "summary": "",
+      "link": "https://gulfnews.com/technology/consumer-electronics/save-up-to-40-per-cent-on-select-asus-laptops-this-national-day-1.500767106",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-01T06:52:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 1
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 3
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 1
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 0
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 1
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 1
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
