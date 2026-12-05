@@ -1,0 +1,782 @@
+{
+  "generated_at": "2026-12-05T16:28:30.331180+00:00",
+  "generated_at_cet": "2026-12-05 17:28",
+  "total_articles": 53,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "069fbdee37ff",
+      "title": "UAE to showcase water sustainability efforts at UN conference in Abu Dhabi",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/05/uae-to-showcase-water-sustainability-efforts-at-un-conference-in-abu-dhabi/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T08:50:36+00:00",
+      "sectors": [
+        {
+          "id": "climate",
+          "label": "Climate Transition",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 5
+    },
+    {
+      "id": "25ad2eff3d63",
+      "title": "UAE Property: 'Should I buy a Dubai home now or wait for regional tensions to ease?'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/money/2026/12/05/uae-property-should-i-buy-a-dubai-home-now-or-wait-for-regional-tensions-to-ease/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T04:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "23e549da8c77",
+      "title": "UAE President Sheikh Mohamed meets Greek Prime Minister in Abu Dhabi",
+      "summary": "UAE President and Greek Prime Minister discuss strengthening Comprehensive Strategic Partnership and regional developments",
+      "link": "https://gulfnews.com/uae/government/uae-president-sheikh-mohamed-meets-greek-prime-minister-in-abu-dhabi-1.500772409",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T14:13:53+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "343eed841902",
+      "title": "Dubai Police use AI to predict new synthetic drugs",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/crime/dubai-police-use-ai-to-predict-new-synthetic-drugs-1.500772433",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T14:08:04+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "9753ad61f865",
+      "title": "France Inter : chanter la mort de Bardella et Maréchal ne constitue pas un manquement pour l’Arcom",
+      "summary": "En janvier dernier, l’humoriste Camille Lorente avait imaginé sur France Inter une comédie musicale dans laquelle Jordan Bardella et Marion Maréchal succombaient à la variole. L’Arcom n’a relevé aucun manquement, mais la séquence a été transmise au comité d’éthique de Radio France.",
+      "link": "https://www.lejdd.fr/Societe/france-inter-chanter-la-mort-de-bardella-et-marechal-ne-constitue-pas-un-manquement-pour-larcom-190443",
+      "source": "Le JDD",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-04T15:01:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "64c6671dbf31",
+      "title": "Abu Dhabi GP: Isack Hadjar claims maiden pole in final race of season",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/05/abu-dhabi-gp-isack-hadjar-claims-maiden-pole-in-final-race-of-season/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T16:03:39+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "f65dd3b1fdf1",
+      "title": "Fire contained in Abu Dhabi's Mussaffah industrial area",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/05/fire-breaks-out-at-factory-in-abu-dhabis-mussaffah-industrial-area/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T11:47:34+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c721703ff98f",
+      "title": "Aayan Khan battles through injury to star as new era of UAE cricket begins in perfect style",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/05/aayan-khan-battles-through-injury-to-star-as-new-era-of-uae-cricket-begins-in-perfect-style/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T10:19:04+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5f144d1efe38",
+      "title": "Gold buyers in UAE face dilemma: Buy now or wait for prices to fall further?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/05/gold-buyers-in-uae-face-dilemma-buy-now-or-wait-for-prices-to-fall-further/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T05:49:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d1e19a6b8697",
+      "title": "Bitcoin nears three-year low as AI encryption fears grow",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T05:45:28+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        },
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "9d79b5274f5f",
+      "title": "President Sheikh Mohamed receives Bahrain Crown Prince in Abu Dhabi",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/05/president-sheikh-mohamed-receives-bahrain-crown-prince-in-abu-dhabi/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T05:12:10+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c94f44152e0e",
+      "title": "Zendaya reveals how she filmed Dune: Part Three sandworm dance in Abu Dhabi",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/05/zendaya-abu-dhabi-dune-three-sandworm-dance/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T02:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "0f5e3d1747d6",
+      "title": "Review: Jennifer Lopez enters her ‘happy era’ at Abu Dhabi Grand Prix concert",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/04/jennifer-lopez-enters-her-happy-era-at-abu-dhabi-grand-prix-concert/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:45:51+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d466f7cf9666",
+      "title": "Isack Hadjar earns maiden F1 pole position at Abu Dhabi Grand Prix",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/isack-hadjar-earns-maiden-f1-pole-position-at-abu-dhabi-grand-prix-1.500772556",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T15:56:33+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5c0f297400c1",
+      "title": "Bitcoin falls to $41,399 as cryptocurrency sell-off deepens",
+      "summary": "",
+      "link": "https://gulfnews.com/business/markets/bitcoin-falls-to-41399-as-cryptocurrency-sell-off-deepens-1.500772555",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T15:51:50+00:00",
+      "sectors": [
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "1e629c9769d2",
+      "title": "Middle East conflict: Key developments UAE residents need to know this evening, December 5",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T15:50:35+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "92cf58f41635",
+      "title": "‘Dubai changed my career’: Mauritian officer returns for love",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/dubai-changed-my-career-mauritian-officer-returns-for-love-1.500772517",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T15:09:23+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "047508629154",
+      "title": "Umrah tragedy: Indian expat family from UAE loses four members in Saudi Arabia accident",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/saudi/umrah-tragedy-indian-expat-family-from-uae-loses-four-members-in-saudi-crash-1.500772251",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T10:04:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "965ef2cfad71",
+      "title": "Abu Dhabi GP: Five things to look out for in Saturday's qualifying",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/abu-dhabi-gp-five-things-to-look-out-for-in-saturdays-qualifying-1.500772324",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T11:22:30+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "f90cbe0ab610",
+      "title": "Abu Dhabi factory fire in Musaffah extinguished; no injuries reported",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-factory-fire-in-musaffah-extinguished-no-injuries-reported-1.500772312",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T11:07:09+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "32fa5bbd995c",
+      "title": "Abu Dhabi launches ‘Emirates of Giving Coalition 2027’ to train 100,000 on International Volunteer Day",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-launches-emirates-of-giving-coalition-2027-to-train-100000-on-international-volunteer-day-1.500772230",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T09:45:07+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "38ddc4352e50",
+      "title": "Dh30m UAE Lottery: One participant bags Dh100,000 - have you checked your ticket?",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dh30m-uae-lottery-one-participant-bags-dh100000-have-you-checked-your-ticket-1.500769061",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-02T17:57:09+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d5466ba684c3",
+      "title": "Israel’s Middle East policies come under scrutiny at Doha Forum",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T16:00:01+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9188d62e8006",
+      "title": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T15:15:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "03ad74be4d63",
+      "title": "Man United v Coventry ​City delayed after protest at Carrington training ground",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/05/man-united-v-coventry-city-delayed-after-protest-at-carrington-training-ground/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T14:46:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "de6d9b67636d",
+      "title": "Oman's hydrocarbon economy to jump 12% in 2027 as Strait of Hormuz stabilises, Fitch says",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/05/omans-hydrocarbon-economy-to-jump-12-in-2027-as-strait-of-hormuz-stabilises-fitch-says/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:53:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "63c45b4bda69",
+      "title": "Middle East latest: Houthi rebels strike Saudi Red Sea island port",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-houthi-rebels-strike-red-sea-port-saudi-arabia/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:39:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cd5772faf9bc",
+      "title": "Iraqi PM Al Zaidi's reform drive gains momentum, but Iranian influence likely to limit success",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/iraqi-pm-al-zaidis-reform-drive-gains-momentum-but-iranian-influence-likely-to-limit-success/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:34:29+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9af575c03f76",
+      "title": "Eight killed and dozens taken hostage in attack on Pakistani mining project",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T11:34:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "24e756e1a8f3",
+      "title": "QatarEnergy's damaged facilities to be back online ahead of schedule, Energy Minister says",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T11:32:41+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "264cccc36660",
+      "title": "SPL: Cristiano Ronaldo closes in on 1,000-goal landmark after securing crucial win for Al Nassr",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/05/spl-cristiano-ronaldo-closes-in-on-1000-goal-landmark-after-securing-crucial-win-for-al-nassr/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T09:28:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "314e7c35584c",
+      "title": "Iranian regime landlords own London base of controversial charity",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/05/iranian-regime-landlords-own-london-base-of-controversial-charity/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T06:00:01+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "357d34f64d6a",
+      "title": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T05:39:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a3822e730aba",
+      "title": "Trump names UN envoy Waltz as next White House press secretary",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/trump-names-un-envoy-waltz-as-next-white-house-press-secretary/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T05:01:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a4866e70f2e8",
+      "title": "Sheikh Zayed and Jimmy Carter’s partnership can guide global philanthropy, says late president's grandson",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/05/sheikh-zayed-and-jimmy-carters-partnership-can-guide-global-philanthropy-says-late-presidents-grandson/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "00223158604a",
+      "title": "Stronger rules on booster seats could cut child injury rates, experts say",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/05/stronger-rules-on-booster-seats-could-cut-child-injury-rates-experts-say/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T02:00:01+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "74f59c920cb9",
+      "title": "US F-16 pilot rescued by drone boat after jet goes down in Strait of Hormuz",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T01:42:07+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1e74b34909d5",
+      "title": "Nvidia misses SEC filing deadline due to issues with 'internal control over financial reporting'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T22:54:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "69892236b3e2",
+      "title": "Bitcoin plummets as experts warn 'window is closing' to adopt post-quantum standards",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/04/bitcoin-crash-pqx-quantum-qday/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T20:39:20+00:00",
+      "sectors": [
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "95aa876d7704",
+      "title": "No direction home: How can we stop GPS jamming?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/04/gps-jamming-map-trustpoint-spoofing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T19:26:08+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "68cbdfc43167",
+      "title": "John Bolton, Trump adviser turned critic, gets six months in prison in classified documents case",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/04/john-bolton-sentencing-trump/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:50:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "51ec50ec989c",
+      "title": "Christine Lagarde elected as next World Economic Forum chair",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/04/christine-lagarde-elected-as-world-economic-forum-chair/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-04T18:32:41+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3c5f5028401d",
+      "title": "Middle East War: US fighter jet crashes near Iran, Riyadh targeted for third straight night",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T02:44:24+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "43bbb637b187",
+      "title": "₹71 billion Kakkayam project to add 1,000MW power capacity in Kerala",
+      "summary": "Kakkayam pumped storage project gets nod as Kerala looks to avert power crises",
+      "link": "https://gulfnews.com/world/asia/india/71-billion-kakkayam-project-to-add-1000-mw-power-capacity-in-kerala-1.500772364",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T14:19:16+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e7f72d1de5fc",
+      "title": "Premier League delays Manchester United vs Coventry City after fans protests at Carrington",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/football/premier-league/premier-league-delays-manchester-united-vs-coventry-city-after-fans-protests-at-carrington-1.500772480",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T14:17:37+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a06048c552d3",
+      "title": "Meet the NASA astronaut running a 42km marathon 400km above Earth",
+      "summary": "",
+      "link": "https://gulfnews.com/world/americas/meet-the-nasa-astronaut-running-a-42km-marathon-400km-above-earth-1.500772451",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T13:46:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "13a66c4d0cca",
+      "title": "Donald Trump faces growing pressure over Iran war as shutdown looms",
+      "summary": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+      "link": "https://gulfnews.com/world/americas/donald-trump-faces-growing-pressure-over-iran-war-as-shutdown-looms-1.500772431",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T13:41:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0331887dd4c1",
+      "title": "Binance to move crypto assets to new wallets, commits $10 million to security",
+      "summary": "",
+      "link": "https://gulfnews.com/business/markets/binance-to-move-crypto-assets-to-new-wallets-commits-10-million-to-security-1.500772444",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T13:35:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5b73080deab2",
+      "title": "Mumbai to get 340-km water transport network by 2028",
+      "summary": "340-km Maritime Transport network planned for Mumbai, select routes by 2028: Fadnavis",
+      "link": "https://gulfnews.com/world/asia/india/mumbai-plans-25-minute-sea-link-to-navi-mumbai-airport-1.500772372",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T13:11:48+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ccf4baea26eb",
+      "title": "The Italian coffee secret that doesn't require an expensive machine",
+      "summary": "",
+      "link": "https://gulfnews.com/best-buys/home-and-kitchen/the-italian-coffee-secret-that-doesnt-require-an-expensive-machine-1.500764934",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T13:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "77b06f27c686",
+      "title": "Kerala doctor suspended for exposing hospital lapses after patient found dead in toilet",
+      "summary": "Kerala Doctor suspended for exposing hospital lapses after patient found dead in toilet",
+      "link": "https://gulfnews.com/world/asia/india/kerala-doctor-suspended-for-exposing-hospital-lapses-after-patient-found-dead-in-toilet-1.500772382",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:59:44+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a4effe0cd972",
+      "title": "'Man-eating' tiger on the loose after escaping Chennai zoo",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/india/man-eating-tiger-on-the-loose-after-escaping-chennai-zoo-1.500772402",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:50:58+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c373892f1771",
+      "title": "Families celebrate 55th Eid Al Etihad at Sheikh Zayed Festival's Memory of the Nation pavilion",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/arts-culture/families-celebrate-55th-eid-al-etihad-at-sheikh-zayed-festivals-memory-of-the-nation-pavilion-1.500772395",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-05T12:35:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 2
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 1
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 1
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 3
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
