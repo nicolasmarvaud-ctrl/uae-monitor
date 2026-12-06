@@ -1,0 +1,700 @@
+{
+  "generated_at": "2026-12-06T19:54:58.164669+00:00",
+  "generated_at_cet": "2026-12-06 20:54",
+  "total_articles": 48,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "36506ccb9b0d",
+      "title": "UAE President attends Formula 1 Etihad Airways Abu Dhabi Grand Prix",
+      "summary": "UAE President attends Formula 1 Etihad Airways Abu Dhabi Grand Prix in presence of Khaled bin Mohamed bin Zayed, Hamdan bin Mohammed bin Rashid, and guests",
+      "link": "https://gulfnews.com/uae/abu-dhabi/uae-president-attends-formula-1-etihad-airways-abu-dhabi-grand-prix-1.500773484",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T18:53:08+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 6,
+      "relevance_score": 7
+    },
+    {
+      "id": "c3b36eb99714",
+      "title": "Abu Dhabi Crown Prince, Dubai Crown Prince attend F1 Abu Dhabi Grand Prix",
+      "summary": "Khaled bin Mohamed bin Zayed, Hamdan bin Mohammed attend start of Formula 1 Etihad Airways Abu Dhabi Grand Prix",
+      "link": "https://gulfnews.com/sport/motorsport/abu-dhabi-crown-prince-dubai-crown-prince-attend-f1-abu-dhabi-grand-prix-1.500773449",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T18:16:32+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 6,
+      "relevance_score": 7
+    },
+    {
+      "id": "44faca03720e",
+      "title": "Dubai introduces new cargo system at Jebel Ali Port to cut delays and speed up trade",
+      "summary": "",
+      "link": "https://gulfnews.com/business/dubai-introduces-new-cargo-system-at-jebel-ali-port-to-cut-delays-and-speed-up-trade-1.500773503",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:34:28+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 5
+    },
+    {
+      "id": "2cb99b1044b6",
+      "title": "Abu Dhabi Finance Week: UAE capital welcomes the world of investment",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/2026/12/06/abu-dhabi-finance-week-uae-capital-welcomes-the-world-of-investment/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:33:37+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "a02e8ae14981",
+      "title": "Guggenheim Abu Dhabi opens December 11, adding to UAE’s cultural landmarks",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/guggenheim-abu-dhabi-opens-december-11-adding-to-uaes-cultural-landmarks-1.500773427",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:24:10+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "3996b73a27c3",
+      "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+      "summary": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement climatique qu’à la défense des droits humains et du multilatéralisme.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
+      "source": "Le Monde International",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-06T19:00:05+00:00",
+      "sectors": [
+        {
+          "id": "climate",
+          "label": "Climate Transition",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "22e48d791ace",
+      "title": "Euro de hand des Bleues, Gasly en route vers son 200e départ… L'actualité sportive en bref",
+      "summary": "Chaque dimanche, le service Sport du JDD revient sur les actualités qu'il ne fallait pas manquer. Au programme : les Bleues du hand lancent leur Euro par une victoire en Pologne, Pierre Gasly s'apprête à disputer son 200e Grand Prix à Abou Dhabi et Rennes comme l'OM jouent gros en Ligue 1.",
+      "link": "https://www.lejdd.fr/sport/euro-de-hand-des-bleues-gasly-en-route-vers-son-200e-depart-lactualite-sportive-en-bref-190617",
+      "source": "Le JDD",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-06T07:48:46+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "7f125b62eaf2",
+      "title": "President Sheikh Mohamed attends Formula 1 Abu Dhabi Grand Prix at Yas Marina Circuit",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/president-sheikh-mohamed-attends-formula-1-abu-dhabi-grand-prix-at-yas-marina-circuit/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:22:02+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "bd33c3223810",
+      "title": "Sheikh Khaled and Sheikh Hamdan attend Abu Dhabi Formula 1 Grand Prix",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/sheikh-khaled-and-sheikh-hamdan-attend-abu-dhabi-formula-1-grand-prix-finale-2026/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T18:04:11+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "3029a0175dcf",
+      "title": "Review: The Script bring craft and graft to Abu Dhabi Grand Prix concert",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/06/review-the-script-bring-craft-and-graft-to-abu-dhabi-grand-prix-concert/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:49:36+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "ae41949fc7de",
+      "title": "Evanescence announced as first act for Abu Dhabi F1 Grand Prix 2027 concerts",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/06/evanescence-announced-as-first-act-for-abu-dhabi-f1-grand-prix-2027-concerts/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:49:35+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "7c8c082fc82b",
+      "title": "Abu Dhabi GP: Max Verstappen wins season finale at Yas Marina after stunning comeback",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/06/abu-dhabi-gp-max-verstappen-wins-incredible-finale-at-yas-marina-after-stunning-comeback/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T14:59:11+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "e15bfe55a65d",
+      "title": "UAE 'proud' of efforts despite falling short at Red Bull Half Court World Finals in Manila",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/2026/12/06/uae-proud-of-efforts-despite-falling-short-at-red-bull-half-court-world-finals-in-manila/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T14:24:29+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "f6f94ceca91e",
+      "title": "Celebrity sightings at Abu Dhabi F1 2026: From Kim Kardashian to Matt Damon",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/06/celebrity-sightings-at-abu-dhabi-f1-2026-from-kim-kardashian-to-matt-damon/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T12:31:06+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5a2de7b32aa1",
+      "title": "Hiker rescued after losing his way in Dubai's Hatta Mountains",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/hiker-rescued-after-losing-his-way-in-dubais-hatta-mountains/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T10:18:21+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "401239c8ef2e",
+      "title": "UAE's winter begins as temperatures set to dip below 10°C",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/uaes-winter-season-begins-with-temperatures-set-to-dip-below-10c/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T09:56:44+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "eaf299e2d0de",
+      "title": "Formula One and Abu Dhabi sign 10-year contract extension until 2040",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/f1/2026/12/06/formula-one-and-abu-dhabi-sign-10-year-contract-extension-until-2040/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T09:36:44+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d51f54faa95b",
+      "title": "Evanescence announced as first headliner for 2027 Abu Dhabi Grand Prix after-race concerts",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/music/evanescence-announced-as-first-headliner-for-2027-abu-dhabi-grand-prix-after-race-concerts-1.500773436",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:45:14+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "ff2e88a068ec",
+      "title": "Kim Kardashian, Neymar, Ronaldo and Shubman Gill share a special moment at Abu Dhabi Grand Prix",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/kim-kardashian-neymar-ronaldo-and-shubman-gill-share-a-special-moment-at-abu-dhabi-grand-prix-1.500773418",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:26:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "1ac891f8d750",
+      "title": "‘I couldn't keep it dry’: Verstappen admits tears after emotional Abu Dhabi GP win",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/motorsport/i-couldnt-keep-it-dry-verstappen-admits-tears-after-emotional-abu-dhabi-gp-win-1.500773365",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T16:16:04+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "307f5cd93dd1",
+      "title": "Gabriel rescues point for Arsenal at Tottenham as North London derby ends in draw",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/06/gabriel-rescues-point-for-arsenal-at-tottenham-as-north-london-derby-ends-in-draw/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:00:56+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0e8e72fa546a",
+      "title": "US stock exchanges move to 23-hour trading, five days a week",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/06/23-5-trading-stock-market/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T18:54:12+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c58c6348f320",
+      "title": "Iranian women granted motorcycle licences – but told they must wear hijab",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/iranian-women-granted-motorcycle-licences-but-told-they-must-wear-hijab/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:55:40+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c020473fb31b",
+      "title": "Pro-Israel Democratic senator Chuck Schumer to retire in 2028",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/06/chuck-schumer-israel-retirement-2028/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T16:53:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4c488745097f",
+      "title": "Office tower in Riyadh is struck by drone in new Houthi attack",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T16:41:37+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bb052a9d46d7",
+      "title": "Sheikh Abdullah holds talks with Nordic-Baltic nations to boost ties",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/sheikh-abdullah-holds-talks-with-nordic-baltic-nations-to-boost-ties/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T15:43:28+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "023855aa9417",
+      "title": "Estonia leads Nordic-Baltic push for deeper defence co-operation with Gulf",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/estonia-leads-nordic-baltic-push-for-deeper-defence-co-operation-with-gulf/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T15:04:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7bc5b3521faf",
+      "title": "'I did it': Eisenkot declares victory in Israeli coalition talks",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/i-did-it-eisenkot-declares-victory-in-israeli-coalition-talks/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T14:56:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c480e9e8844b",
+      "title": "Warren Buffett's energy bets were a mixed bag",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/06/warren-buffetts-energy-bets-were-a-mixed-bag/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T14:17:16+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ad235e351fdf",
+      "title": "UN 'renewal' must move beyond mere promises, says ex-General Assembly leader",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/un-renewal-must-move-beyond-mere-promises-says-ex-general-assembly-leader/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T13:25:06+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "99a59d068b44",
+      "title": "Enabling the AI-native nation: The operator’s role when government goes agentic",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/advertorial/2026/12/06/enabling-the-ai-native-nation-the-operators-role-when-government-goes-agentic/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T11:50:09+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4b664952886b",
+      "title": "Terra seeks to turn commitments into investment-ready projects at UN Water Conference",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/06/terra-seeks-to-turn-commitments-into-investment-ready-projects-at-un-water-conference/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T11:26:50+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "02fd4626f0d3",
+      "title": "Turkey responds to Saudi requests for support amid rising regional tension",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/06/turkey-responds-to-saudi-requests-for-support-amid-rising-regional-tension/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T11:20:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7f067258b11a",
+      "title": "Jordan to host talks on upholding laws of war",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/jordan-china-law/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T11:14:58+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8a309ca0fecb",
+      "title": "MI6 chief warns Iran's actions could reignite war",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/06/mi6-chief-warns-irans-actions-could-reignite-war/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T11:01:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "22bf4d8ff3ff",
+      "title": "Fighting in Sudan's Blue Nile region displaces 50,000 families",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/fighting-in-sudans-blue-nile-region-displaces-50000-families/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T10:30:22+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "76d8cb77e7bd",
+      "title": "Hamas military wing chief Nafez Sabih killed in Israeli strike on Gaza city",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T10:29:31+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a19a750b6ace",
+      "title": "From Umm Kulthum to Burna Boy: Youssou N'Dour on the music that has inspired his career",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/06/from-umm-kulthum-to-burna-boy-youssou-ndour-on-the-music-that-has-inspired-his-career/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T10:23:52+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6bb7cb2d2a38",
+      "title": "Calls grow for Egypt's universities to end dorm bans on married women",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/06/calls-grow-for-egypts-universities-to-end-dorm-bans-on-married-women/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T09:34:17+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "79001e86e8dc",
+      "title": "Middle East conflict: Smoke rises from Riyadh tower as tanker hit by unknown projectile near Strait of Hormuz",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T02:34:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ab789f67074b",
+      "title": "Gadi Eisenkot tells Israeli president he can form government",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/gadi-eisenkot-tells-israeli-president-he-can-form-government-1.500773510",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:29:31+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "d91d3dac1088",
+      "title": "Alex Eala, Janice Tjen exhibition match in Philippines to make history with record crowd",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/tennis/alex-eala-janice-tjen-exhibition-match-in-philippines-to-make-history-with-record-crowd-1.500773505",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:28:21+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7974508ec6e8",
+      "title": "Light aircraft carrying three crashes into sea off Spain",
+      "summary": "Light aircraft carrying three crashes into sea off Spain",
+      "link": "https://gulfnews.com/world/europe/light-aircraft-carrying-three-crashes-into-sea-off-spain-1.500773433",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T19:05:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "81340d2b7892",
+      "title": "McLaren lose third place to Red Bull after Norris penalty",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/mclaren-lose-third-place-to-red-bull-after-norris-penalty-1.500773466",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T18:06:56+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0eb85c0e11a4",
+      "title": "Manchester City reiterate position as Premier League publishes full ruling",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/football/manchester-city-reiterate-position-as-premier-league-publishes-full-ruling-1.500773444",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T17:53:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7000ca83c2f6",
+      "title": "Shah Rukh Khan fever reaches Barcelona as 'Daddy Cool' from upcoming film King plays at Camp Nou",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/football/shah-rukh-khan-fever-reaches-barcelona-as-daddy-cool-from-upcoming-film-king-plays-at-camp-nou-1.500773398",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T16:54:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "57c970b88331",
+      "title": "Saudi-led coalition confirms projectile attack on Riyadh's Al Faisaliah Tower",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-confirms-projectile-attack-on-riyadhs-al-faisaliah-tower-1.500773369",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T16:18:05+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9653887ea9c3",
+      "title": "14-year-old girl found hanging in hostel room in Bengal's Sonarpur, mother suspects murder",
+      "summary": "Class 10 student found dead in hostel room in Bengal&apos;s Sonarpur; family demands probe",
+      "link": "https://gulfnews.com/world/asia/india/14-year-old-girl-found-hanging-in-hostel-room-in-bengals-sonarpur-mother-suspects-murder-1.500772986",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-06T15:58:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 1
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 1
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 2
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
