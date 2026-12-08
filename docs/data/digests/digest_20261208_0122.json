@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-12-08T01:22:32.857613+00:00",
+  "generated_at_cet": "2026-12-08 02:22",
+  "total_articles": 33,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "c2f636132e08",
+      "title": "UAE could move ahead in AI race amid global data centre energy shortfall, Dubai conference told",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/uae-could-move-ahead-in-ai-race-amid-global-data-centre-energy-shortfall-dubai-conference-told/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T15:35:17+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 6
+    },
+    {
+      "id": "ed5e8016b66a",
+      "title": "Gramercy gets nod for Abu Dhabi office as El-Erian hails UAE's resilience",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/banking/2026/12/07/gramercy-gets-nod-for-abu-dhabi-office-as-el-erian-hails-uaes-resilience/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T14:32:19+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "2a9d4631ba87",
+      "title": "L’empire Bolloré, du papier à la culture en passant par les médias et l’édition",
+      "summary": "En 1822, personne n’aurait pu imaginer le destin des papeteries d’Odet, spécialisées dans les papiers ultra-fins. Quand Vincent Bolloré en prend la direction en 1981, il s’intéresse à la logistique et aux transports. Le groupe est présent dans 42 ports africains. Le Breton rachète ensuite des médias : télé, radio, presse écrite. Son appétit s’étend à la communication avec Havas et à l’édition, via Hachette. Il investit aussi dans la musique avec Universal et le cinéma via Canal+ et UGC.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261207-l-empire-bollor%C3%A9-du-papier-%C3%A0-la-culture-en-passant-par-les-m%C3%A9dias-et-l-%C3%A9dition",
+      "source": "France 24 Eco FR",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-07T21:56:27+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "c140e40a953c",
+      "title": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
+      "summary": "L’approche de l’élection présidentielle de 2027 ne semble pas inciter le candidat de La France insoumise à tempérer ses remontrances à la presse écrite, télévisée ou radio. Si certaines sont justifiées, elles témoignent surtout d’une stratégie de la tension que le leader de gauche cultive depuis longtemps.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
+      "source": "Le Monde Economie",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-07T05:00:15+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2d9de17c6c56",
+      "title": "Sheikh Khaled reviews masterplan for new Abu Dhabi business district",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/sheikh-khaled-reviews-masterplan-for-new-abu-dhabi-business-district/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T19:03:06+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "4b9fcfe7d4aa",
+      "title": "Sheikh Hamdan approves Awqaf Dubai's new investment policy to boost asset growth",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/sheikh-hamdan-approves-awqaf-dubais-new-investment-policy-to-boost-asset-growth/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T17:35:59+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "a65ef32a86aa",
+      "title": "Dubai Police seize 24kg of drugs hidden in lorry at land border",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/dubai-police-seize-24kg-of-drugs-hidden-in-lorry-at-land-border/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T16:50:31+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "de979436eecb",
+      "title": "Landmark UAE study shows 1.67 million tonnes of food lost or wasted in 2025",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/landmark-uae-study-shows-167-million-tonnes-of-food-lost-or-wasted-in-2025/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T15:32:37+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "eadba560b123",
+      "title": "UAE in ‘dogfight’ for ODI status after Nicholas Kirton’s Glenn Maxwell-inspired innings saves Canada",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/07/uae-in-dogfight-for-odi-status-after-nicholas-kirtons-glenn-maxwell-inspired-innings-saves-canada/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T15:13:30+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "026ea2e44ef9",
+      "title": "'Our home is united': UAE tribes mark 55 years of union at annual march",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/our-home-is-united-uae-tribes-mark-55-years-of-union-at-annual-march/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T13:40:10+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "e0b87b2b869b",
+      "title": "Preparing for 'Q-Day': UAE steps up efforts to guard against quantum-powered threats",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/07/preparing-for-q-day-uae-steps-up-efforts-to-guard-against-quantum-powered-threats/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T13:29:43+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "cc41ef9e6762",
+      "title": "UAE trade model remains strong despite being 'tested' this year",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/07/uae-trade-model-remains-strong-despite-being-tested-this-year/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T12:41:45+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "dd5f8b39222e",
+      "title": "Abu Dhabi water conference: Beyond promises towards a water-secure future",
+      "summary": "",
+      "link": "https://gulfnews.com/opinion/op-eds/abu-dhabi-water-conference-beyond-promises-towards-a-water-secure-future-1.500774597",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T01:12:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "a41fb800934d",
+      "title": "Cartoon for December 8, 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/08/israel-government-gadi-eisenkot-benjamin-netanyahu-yashar-likud-palestine/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T00:01:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "898e17e1e7e8",
+      "title": "Trump threatens foreign aid cuts and ending Ukraine support if government shuts down",
+      "summary": "(Bloomberg) -- President Donald Trump threatened to relocate US troops from Asia, Europe and Africa and curb aid for Ukraine if lawmakers let government funding lapse by week’s end.",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T23:24:22+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5608f8f1028b",
+      "title": "Nvidia's chief lawyer 'didn't know what Jensen Huang was thinking', transcript reveals",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/07/tim-teter-testimony-nvidia-jensen-huang/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T22:47:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5e566b35b193",
+      "title": "Palisades nuclear restart critics increase opposition as Holtec announces cold shutdown",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/07/palisades-power-plant-restart-update-holtec/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T21:29:27+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e79827a81d70",
+      "title": "Glencore says progress made in sale of DRC assets to Orion CMC",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/07/glencore-drc-orion-adq/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T20:59:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "753313b780fa",
+      "title": "UN adopts resolution to protect hospitals in war zones, with US and Russia abstaining",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/08/unsc-resolution-denmark-hospitals-ai/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T20:52:57+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5d6889a70542",
+      "title": "Pentagon drops ‘friendly fire’ term after US fighter jet mistakenly shot down",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/07/friendly-fire-pentagon-f-16/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T20:51:14+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5d41925c4663",
+      "title": "Iran's Foreign Minister says Middle East needs 'new security structure'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/tucker-carlson-iran-araghchi-interview/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T20:27:19+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "90b03c968419",
+      "title": "Greece and Bahrain join forces at UN to defend Strait of Hormuz and Red Sea",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/07/greece-and-bahrain-join-forces-at-un-to-defend-strait-of-hormuz-and-red-sea/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T19:30:52+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8cc5ed0017dd",
+      "title": "The 25 best games on the Nintendo Switch 2",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/12/07/nintendo-switch-2-best-games-mario-kart-world-metacritic/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T17:50:40+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7eaee248f7d8",
+      "title": "Gaza displacement camps declared disaster zones after repeated flooding",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T16:25:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ae16e18137ed",
+      "title": "UN sounds alarm on funding crisis as it marks anniversary of Refugee Convention",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/07/un-sounds-alarm-on-funding-crisis-as-it-marks-anniversary-of-refugee-convention/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T16:19:24+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f417370f2bf0",
+      "title": "Moody's to buy stake in Saudi Arabia's first domestic credit rating agency",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/07/moodys-to-buy-stake-in-saudi-arabias-first-domestic-credit-rating-agency/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T15:57:48+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "dca7c379f520",
+      "title": "Iran seeks to outsmart Western defences with hybrid missiles",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/07/iran-seeks-to-outsmart-defences-with-hybrid-missiles/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T15:24:48+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b128dde91ecd",
+      "title": "UK ducks Muslim Brotherhood ban after eight asylum cases granted",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/07/uk-ducks-muslim-brotherhood-ban-after-eight-asylum-cases-granted/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T14:53:33+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8f0d35fff183",
+      "title": "Golden Globes 2027: The Odyssey leads with nine nods and Ramy Youssef nominated",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/07/golden-globes-2027-nominations/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T14:18:07+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "664302cca74f",
+      "title": "Hezbollah's potato cannon: Protesters use home-made weapons to inflict maximum damage in Lebanon",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/hezbollahs-potato-cannons-protesters-use-home-made-weapons-to-inflict-maximum-damage-in-lebanon/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T14:02:37+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8878e83ad509",
+      "title": "What it takes to turn water finance into running taps",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/07/un-water-conference-abu-dhabi-finance-projects-tariffs/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ecb01116a526",
+      "title": "More than 130 nations commit to upholding laws of war",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/jordans-king-abdullah-calls-for-end-to-double-standards-in-rules-of-war/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T13:54:31+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f251470a6db3",
+      "title": "Sudan's military moves troops into Blue Nile region to counter RSF offensive",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-07T13:31:10+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 1
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 1
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
