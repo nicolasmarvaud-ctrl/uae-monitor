@@ -1,0 +1,666 @@
+{
+  "generated_at": "2026-12-08T23:10:32.548696+00:00",
+  "generated_at_cet": "2026-12-09 00:10",
+  "total_articles": 44,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "aa7e83f4d39c",
+      "title": "New tool helps Abu Dhabi detect 40 oil spills in UAE waters in six months",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/new-tool-helps-abu-dhabi-detect-40-oil-spills-in-uae-waters-in-six-months/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T15:28:24+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "d65e01c166ae",
+      "title": "Abu Dhabi, Ras Al Khaimah explore high-speed electric Seaglider transport link",
+      "summary": "",
+      "link": "https://gulfnews.com/living-in-uae/transport/abu-dhabi-ras-al-khaimah-explore-high-speed-electric-seaglider-transport-link-1.500776202",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T20:05:11+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "8f256b4a5a8c",
+      "title": "UAE President receives UN Secretary-General in Abu Dhabi",
+      "summary": "UAE President receives UN Secretary-General in Abu Dhabi",
+      "link": "https://gulfnews.com/uae/government/uae-president-receives-un-secretary-general-in-abu-dhabi-1.500776216",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:13:25+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "2a9d4631ba87",
+      "title": "L’empire Bolloré, du papier à la culture en passant par les médias et l’édition",
+      "summary": "En 1822, personne n’aurait pu imaginer le destin des papeteries d’Odet, spécialisées dans les papiers ultra-fins. Quand Vincent Bolloré en prend la direction en 1981, il s’intéresse à la logistique et aux transports. Le groupe est présent dans 42 ports africains. Le Breton rachète ensuite des médias : télé, radio, presse écrite. Son appétit s’étend à la communication avec Havas et à l’édition, via Hachette. Il investit aussi dans la musique avec Universal et le cinéma via Canal+ et UGC.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261207-l-empire-bollor%C3%A9-du-papier-%C3%A0-la-culture-en-passant-par-les-m%C3%A9dias-et-l-%C3%A9dition",
+      "source": "France 24 Eco FR",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-07T21:56:27+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "fb79b25c0b11",
+      "title": "Abu Dhabi Finance Week: Day two wraps up major investments and deals with fintech on the agenda next",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/2026/12/08/abu-dhabi-finance-week-live-blog-latest-news/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T17:13:11+00:00",
+      "sectors": [
+        {
+          "id": "fintech",
+          "label": "Fintech",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "8d7e8cd23f1f",
+      "title": "Abu Dhabi unveils Tamm 5.0 with GovIQ AI assistant that can anticipate what users want",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/abu-dhabi-unveils-tamm-50-with-goviq-ai-assistant-that-can-anticipate-what-users-want/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:47:13+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "579b72cc16c8",
+      "title": "UAE launches Mira Lab at Gitex Global to let public shape AI-powered government services",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-launches-mira-lab-at-gitex-global-to-let-public-shape-ai-powered-government-services/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:36:44+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "dae4ddc642a1",
+      "title": "Dubai GDRFA unveils 14 AI innovations at Gitex 2026",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/dubai-gdrfa-unveils-14-ai-innovations-at-gitex-2026-1.500776194",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:20:34+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "a1bb7e4184a1",
+      "title": "At Culture Summit Abu Dhabi 2026, culture, creativity and AI shape conversations",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/at-culture-summit-abu-dhabi-2026-culture-creativity-and-ai-shape-conversations-1.500776162",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:04:03+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "fbb12fd7572c",
+      "title": "Guggenheim Abu Dhabi officially opened by Sheikh Khaled",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/guggenheim-abu-dhabi-officially-opened-by-sheikh-khaled/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T18:44:43+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2fd07b0166de",
+      "title": "ADX depository joins Euroclear to ease foreign access to Abu Dhabi markets",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/2026/12/08/adx-depository-joins-euroclear-to-ease-foreign-access-to-abu-dhabi-markets/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T16:35:26+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5e566cefd42e",
+      "title": "Dubai draws nearly 66,000 new investors this year as foreign money more than doubles since 2021",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/2026/12/08/dubai-draws-nearly-66000-new-investors-this-year-as-foreign-money-more-than-doubles-since-2021/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T16:09:15+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9c171934d4d7",
+      "title": "Gitex 2026: Du unveils data centres sub-brand and cybersecurity arm could 'maybe' follow",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/gitex-2026-du-unveils-data-centres-sub-brand-and-cybersecurity-arm-could-maybe-follow/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T15:15:03+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "ab141dd44ad6",
+      "title": "‘Time tax’ – The secret cost of bureaucracy and how Abu Dhabi is fixing it",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/08/tamm-abu-dhabi-ai-government/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "199c25b6cc23",
+      "title": "UAE secures $43 billion to close annual $130 billion gap in water financing",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-sets-ambitions-for-un-water-week-with-43-billion-pledge/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T13:46:33+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c41b40e09418",
+      "title": "UAE President receives President of Belarus",
+      "summary": "UAE President receives President of Belarus",
+      "link": "https://gulfnews.com/uae/government/uae-president-receives-president-of-belarus-3-1.500776208",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:21:02+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "cc5b2e548310",
+      "title": "UAE and Kazakhstan Presidents discuss bilateral ties",
+      "summary": "UAE and Kazakhstan Presidents discuss bilateral ties",
+      "link": "https://gulfnews.com/uae/government/uae-and-kazakhstan-presidents-discuss-bilateral-ties-1.500776204",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:17:21+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d26d3c644161",
+      "title": "UAE President receives Prime Minister of Qatar",
+      "summary": "UAE President receives Prime Minister of Qatar",
+      "link": "https://gulfnews.com/uae/government/uae-president-receives-prime-minister-of-qatar-1.500776195",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:09:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "70c03f44be5b",
+      "title": "Ras Al Khaimah plans electric air taxi services linking Al Marjan Island and Jebel Jais in 2027",
+      "summary": "",
+      "link": "https://gulfnews.com/living-in-uae/transport/ras-al-khaimah-plans-electric-air-taxi-services-linking-al-marjan-island-and-jebel-jais-in-2027-1.500776188",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T18:51:16+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "8910a9db2aae",
+      "title": "US Commerce Department eases export controls on Syria",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/08/syria-export-controls/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T21:45:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "fba7fe65ee9a",
+      "title": "Microsoft warns AI agents 'talk to each other' in language humans can't understand",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/microsoft-warns-ai-agents-talk-to-each-other-in-language-humans-cant-understand/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T21:10:44+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a2234ddd5e81",
+      "title": "Two years after Assad’s fall, Syria’s families fear the missing have been forgotten",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/08/syria-missing-relatives-anniversary-assad/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T21:04:02+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c69cefcadae9",
+      "title": "Belgium to investigate alleged flights breaching its arms embargo on Israel",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/08/belgium-to-investigate-alleged-flights-breaching-its-arms-embargo-on-israel/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:43:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1720dca2ab06",
+      "title": "President Sheikh Mohamed meets Qatari PM and Kuwaiti Crown Prince at UN Water Conference",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/president-sheikh-mohamed-meets-qatari-pm-and-kuwaiti-crown-prince-at-un-water-conference/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:23:54+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f36769fcfd39",
+      "title": "Suspects conspired to divert Nvidia products to China, US Justice Department claims",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/doj-nvidia-indictment-liaw-chang-shao/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:09:58+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ab8d61895f55",
+      "title": "UN Water Conference: Day two to focus on investments for lives and livelihood",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/climate/2026/12/08/abu-dhabi-un-water-conference-uae/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T18:00:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a8a962d3e99c",
+      "title": "Kodak revives microfilm due to demand for products safe from cyber attacks",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/kodak-revives-microfilm-film-archives/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T17:27:34+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "386c02738a5f",
+      "title": "US Navy confirms 14 deaths by suicide and 124 attempts since launch of Iran war",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/08/14-us-navy-suicides-iran-war/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T17:12:12+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cf4bcbe3f8e4",
+      "title": "Four workers injured as Houthi drone attack causes fire at Saudi gas station",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/gulf/2026/12/08/four-workers-injured-as-houthi-drone-attack-causes-fire-at-saudi-gas-station/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T17:05:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "57055acbd8a0",
+      "title": "Trailblazing refugee sets out challenges of returning to life in Syria",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/08/trailblazing-refugee-sets-out-challenges-of-returning-to-life-in-syria/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T16:39:35+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0df11afacc62",
+      "title": "Drought-fighting crop technology takes Dh4m top prize at UN Water Conference",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/drought-fighting-crop-technology-takes-dh4-million-top-prize-at-un-water-conference/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T16:23:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9d94f6c52074",
+      "title": "Alexandria Ocasio-Cortez announces run for Senate seat in 2028",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/08/aoc-senate-2028-progressive-schumer-new-york/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T15:50:21+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f684943df011",
+      "title": "Iran war exacerbating food crises in six countries, aid group warns",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/08/iran-war-exacerbating-food-crises-in-six-countries-aid-group-warns/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T15:35:16+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "342b51ad0a86",
+      "title": "Scott Bessent says Iran economic collapse is in 'acceleration phase'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T15:02:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4c0a2c9bb087",
+      "title": "Can a chatbot replace your imam, priest or rabbi?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/08/can-a-chatbot-replace-your-imam-priest-or-rabbi/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:39:23+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a7d726a9d630",
+      "title": "Robert Downey Jr says Chris Evans joined ‘woo-woo’ Avengers: Doomsday workshop",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/08/robert-downey-jr-says-chris-evans-joined-woo-woo-avengers-doomsday-workshop/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:34:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3c3001fadf49",
+      "title": "Australia 'prepared' to be booed in Perth as Sandpapergate hangs over New Zealand Test",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/08/australia-prepared-to-be-booed-in-perth-as-sandpapergate-hangs-over-new-zealand-test/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "534f29019911",
+      "title": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/08/lebanon-braces-for-further-unrest-as-aoun-signs-hezbollah-case-referral/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T13:59:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2c9b16e2eae5",
+      "title": "Can Eisenkot oust Netanyahu? Three hurdles before Knesset test",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/08/can-eisenkot-oust-netanyahu-three-hurdles-before-knesset-test/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T13:30:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "de61a49e831e",
+      "title": "New Year, Isra Wal Miraj holidays: Kuwait confirms January days off",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/kuwait/new-year-isra-wal-miraj-holidays-kuwait-confirms-january-days-off-1.500776262",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T20:20:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "26394c39b490",
+      "title": "Messi lost his 'joy' following the death of his father",
+      "summary": "Messi lost his &apos;joy&apos; following the death of his father",
+      "link": "https://gulfnews.com/sport/football/messi-lost-his-joy-following-the-death-of-his-father-1.500776235",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:52:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "141cbdcb3451",
+      "title": "Middle East conflict: US unveils new sanctions on Iran; Houthis attack Saudi gas station",
+      "summary": "",
+      "link": "https://gulfnews.com/world/americas/middle-east-conflict-us-unveils-new-sanctions-on-iran-houthis-attack-saudi-gas-station-1.500774893",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T03:05:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6247bedf892f",
+      "title": "Frank Miller, comic book legend behind 'Sin City', Batman and Daredevil, dies aged 69",
+      "summary": "&apos;Sin City&apos; comic book giant Frank Miller dies",
+      "link": "https://gulfnews.com/entertainment/frank-miller-comic-book-legend-behind-sin-city-batman-and-daredevil-dies-aged-69-1.500776223",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:30:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4b98c3ae1725",
+      "title": "Two children wouldn’t stop crying: Neighbours broke down the door and found their parents dead",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/two-children-wouldnt-stop-crying-neighbours-broke-down-the-door-and-found-their-parents-dead-1.500776196",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-08T19:21:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 6
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 0
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 1
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
