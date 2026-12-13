@@ -1,6 +1,10 @@
 {
   "digests": [
     {
+      "filename": "digest_20261213_0358.json",
+      "date": "20261213_0358"
+    },
+    {
       "filename": "digest_20261212_2315.json",
       "date": "20261212_2315"
     },
@@ -235,10 +239,6 @@
     {
       "filename": "digest_20261112_1605.json",
       "date": "20261112_1605"
-    },
-    {
-      "filename": "digest_20261111_1916.json",
-      "date": "20261111_1916"
     }
   ]
 }
