@@ -1,0 +1,945 @@
+{
+  "generated_at": "2026-12-15T09:33:21.184543+00:00",
+  "generated_at_cet": "2026-12-15 10:33",
+  "total_articles": 65,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "978686cfd631",
+      "title": "New Year 2027 fireworks in the UAE: Where to watch displays in Dubai, Abu Dhabi and beyond",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/07/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:02:34+00:00",
+      "sectors": [],
+      "bilateral_score": 6,
+      "relevance_score": 6
+    },
+    {
+      "id": "47f649251120",
+      "title": "Middlesex University Dubai hosts UAE’s first inter-university road race",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/middlesex-university-dubai-hosts-uaes-first-inter-university-road-race-1.500784331",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:39:19+00:00",
+      "sectors": [],
+      "bilateral_score": 4,
+      "relevance_score": 4
+    },
+    {
+      "id": "2a9d4631ba87",
+      "title": "L’empire Bolloré, du papier à la culture en passant par les médias et l’édition",
+      "summary": "En 1822, personne n’aurait pu imaginer le destin des papeteries d’Odet, spécialisées dans les papiers ultra-fins. Quand Vincent Bolloré en prend la direction en 1981, il s’intéresse à la logistique et aux transports. Le groupe est présent dans 42 ports africains. Le Breton rachète ensuite des médias : télé, radio, presse écrite. Son appétit s’étend à la communication avec Havas et à l’édition, via Hachette. Il investit aussi dans la musique avec Universal et le cinéma via Canal+ et UGC.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261207-l-empire-bollor%C3%A9-du-papier-%C3%A0-la-culture-en-passant-par-les-m%C3%A9dias-et-l-%C3%A9dition",
+      "source": "France 24 Eco FR",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-07T21:56:27+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "c4ddabdd4a5f",
+      "title": "Accusée de «désinformation climatique», Sud Radio attaque QuotaClimat en diffamation",
+      "summary": "Sud Radio réclame 130 000 euros à QuotaClimat, qui l’avait placée en tête d’un classement de la «désinformation climatique». L’association dénonce une «procédure bâillon». L’Arcom, qui a mis en garde la station à quatre reprises, a tenté en vain une médiation.",
+      "link": "https://www.mediapart.fr/journal/ecologie/151226/accusee-de-desinformation-climatique-sud-radio-attaque-quotaclimat-en-diffamation",
+      "source": "Mediapart",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-15T06:06:08+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "b74dcc200e9a",
+      "title": "Dubai exhibition explores mythology to confront colonial legacy and climate change",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/art-design/2026/12/15/dubai-exhibition-explores-mythology-to-confront-colonial-legacy-and-climate-change/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T03:06:00+00:00",
+      "sectors": [
+        {
+          "id": "climate",
+          "label": "Climate Transition",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "f3cc173fa616",
+      "title": "Mansour bin Zayed launches Ihya’a initiative to revive UAE waters and boost food security",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/environment/mansour-bin-zayed-launches-ihyaa-initiative-to-revive-uae-waters-and-boost-food-security-1.500784302",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:28:44+00:00",
+      "sectors": [
+        {
+          "id": "food_security",
+          "label": "Food Security",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "70d3d7f5f410",
+      "title": "EN DIRECT, guerre en Ukraine : un important échange de prisonniers commencera en Biélorussie ce mardi, annonce l’agence officielle biélorusse",
+      "summary": "Cet échange a lieu dans le cadre de l’accord établi en novembre, lors du dernier round de négociations à Abou Dhabi. Selon le président des Etats-Unis, Donald Trump, il doit concerner 3 404 prisonniers, soit 1 702 de chaque pays.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
+      "source": "Le Monde International",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-15T05:58:52+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "43971c98194e",
+      "title": "Temps de parole politique : l’Arcom classe Matthieu Pigasse dans la catégorie «divers gauche»",
+      "summary": "Selon le référentiel de l’Arcom du 8 décembre, consulté par le JDD, Matthieu Pigasse est désormais classé dans la catégorie « divers gauche ». Les interventions politiques du banquier d’affaires et propriétaire de Radio Nova seront ainsi comptabilisées au titre de cette sensibilité.",
+      "link": "https://www.lejdd.fr/Societe/temps-de-parole-politique-larcom-classe-matthieu-pigasse-dans-la-categorie-divers-gauche-191353",
+      "source": "Le JDD",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-14T15:36:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "80982593ac27",
+      "title": "From affordable Chinese EVs to longer ranges: Six trends reshaping the UAE electric car market",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/lifestyle/motoring/2026/12/15/from-affordable-chinese-evs-to-longer-ranges-six-trends-reshaping-the-uae-electric-car-market/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:55:32+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "2727cb97ffc1",
+      "title": "Abu Dhabi launches home visits for 2,000 families to boost children's well-being",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/abu-dhabi-launches-home-visits-for-2000-families-to-boost-childhood-wellbeing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:49:40+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c6e8df1afa57",
+      "title": "Oleksandr Usyk, Vince Carter and Jake Paul among stars confirmed for Dubai World Sports Summit",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/2026/12/15/oleksandr-usyk-vince-carter-and-jake-paul-among-stars-confirmed-for-dubai-world-sports-summit/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:29:49+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "51606f97d143",
+      "title": "Study of ancient Sharjah site unearths evidence of Stone Age skull surgery",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/study-of-ancient-sharjah-site-unearths-evidence-of-stone-age-skull-surgeries-as-early-medical-systems-formed/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:02:35+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "d194cc841d6a",
+      "title": "Dubai’s budget reaffirms its stability for residents and investors",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/editorial/2026/12/15/dubai-uae-budget-growth/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T05:17:10+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "3be63240e463",
+      "title": "Winners of 20th Al Burda Award honoured at Louvre Abu Dhabi",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/15/winners-of-20th-al-burda-award-honoured-at-louvre-abu-dhabi/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T04:00:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "1a64d5a593bb",
+      "title": "UAE-Azerbaijan Cepa is bearing fruit, Baku's Economy Minister says",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/14/uae-azerbaijan-cepa-is-bearing-fruit-bakus-economy-minister-says/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T21:51:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c1bd3937562f",
+      "title": "Ras Al Khaimah New Year’s Eve 2027: Fireworks, road closures, parking and where to watch",
+      "summary": "",
+      "link": "https://gulfnews.com/living-in-uae/ask-us/ras-al-khaimah-new-years-eve-2027-fireworks-parking-road-closures-1.500784342",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T09:14:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "0928eee4e59f",
+      "title": "UAE cinema bookings soar for Avengers Doomsday ahead of release; Dune: Part Three holds strong",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/dunesday-in-uae-avengers-doomsday-sends-cinema-bookings-soaring-dune-part-3-holds-strong-1.500784351",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T09:02:48+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "979194fb31c8",
+      "title": "Why content creation is becoming serious business in the UAE",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/why-content-creation-is-becoming-serious-business-in-the-uae-1.500784350",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T09:02:36+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "dd7a1b0a0901",
+      "title": "Gold bounces back as UAE rates climb ahead of US PPI",
+      "summary": "",
+      "link": "https://gulfnews.com/business/gold-bounces-back-as-uae-rates-climb-ahead-of-us-ppi-1.500784339",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:59:50+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "8b3271d80d0b",
+      "title": "UAE schools welcome more than 1.27 million students in 2026–27 academic year",
+      "summary": "UAE 2026 in review: Education reforms advance national talent, future skills",
+      "link": "https://gulfnews.com/uae/education/uae-schools-welcome-more-than-127-million-students-in-202627-academic-year-1.500784263",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:49:50+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "f070f64f9214",
+      "title": "Sheikh Khaled visits UAE-born Saddle café in Miami during G20 Summit",
+      "summary": "",
+      "link": "https://gulfnews.com/lifestyle/sheikh-khaled-visits-uae-born-saddle-caf%C3%A9-in-miami-during-g20-summit-1.500784299",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:19:02+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "05af4d18a5ab",
+      "title": "Dubai Municipality to issue new pet guide for dog and cat owners to promote responsible ownership",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai-municipality-to-issue-new-pet-guide-for-dog-and-cat-owners-to-promote-responsible-ownership-1.500784294",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:10:22+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b373ece17e99",
+      "title": "UAE tax 2027: What UAE businesses need to prepare for",
+      "summary": "",
+      "link": "https://gulfnews.com/business/analysis/uae-tax-2027-what-uae-businesses-need-to-prepare-for-1.500784281",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:06:06+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "e02bfce496df",
+      "title": "French nursery and kindergarten Al Jabr EFI opens enrolment for children aged 1 to 6 in Dubai",
+      "summary": "",
+      "link": "https://gulfnews.com/business/corporate-news/french-nursery-and-kindergarten-al-jabr-efi-opens-enrolment-for-children-aged-1-to-6-in-dubai-1.500784286",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:50:38+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "031ca8561d32",
+      "title": "Beyond the red carpet: What surprised me at the Dune: Part Three Abu Dhabi premiere",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/beyond-the-red-carpet-what-surprised-me-at-the-dune-part-three-abu-dhabi-premiere-1.500784202",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:46:42+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "381b0278b9f1",
+      "title": "UAE's non-oil trade with G20 economies reaches Dh1.7 trillion",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/uaes-non-oil-trade-with-g20-economies-reaches-dh17-trillion-1.500784206",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:16:44+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "37f797af9b18",
+      "title": "Dune: Part Three Abu Dhabi premiere: Inside a glamorous night of cosplay, costumes and Hollywood secrets",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/dune-part-three-abu-dhabi-premiere-inside-a-glamorous-night-of-cosplay-costumes-and-hollywood-secrets-1.500784208",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:10:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c66757d54490",
+      "title": "Dubai's ARMAF teams up with Neymar Jr. to redefine fragrance excellence",
+      "summary": "",
+      "link": "https://gulfnews.com/gn-focus/company-news/dubais-armaf-teams-up-with-neymar-jr-to-redefine-fragrance-excellence-1.500784228",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:51:39+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c709f806237f",
+      "title": "SignSplit secures Spot in UAE's Future 100, expands regional presence",
+      "summary": "",
+      "link": "https://gulfnews.com/business/corporate-news/signsplit-secures-spot-in-uaes-future-100-expands-regional-presence-1.500784220",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:45:50+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "680a84e3e991",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its [&#8230;] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews .",
+      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "source": "SpaceNews",
+      "source_lang": "en",
+      "category": "international",
+      "published": "2026-12-09T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "df70fcf0b771",
+      "title": "Iraq’s ruling coalition backs Al Zaidi’s push to assert state authority",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/iraqs-ruling-coalition-backs-al-zaidis-push-to-assert-state-authority/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:58:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7532a2068fc1",
+      "title": "OpenAI launches Skydive as 'fastest way for AI to operate a computer'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/15/openai-launches-skydive-as-fastest-way-for-ai-to-operate-a-computer/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:52:40+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6e639f354e64",
+      "title": "Copper falls to lowest in a year as tech sell-off and rate fears weigh",
+      "summary": "Metal has dropped more than 20 per cent from September's record as the Fed under Kevin Warsh tightens policy",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:48:01+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a740c6bd5e09",
+      "title": "Trump hypes Ukraine-Russia ceasefire, Hezbollah protests expand and Eisenkot approves October 7 inquiry",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/15/trump-hypes-ukraine-russia-ceasefire-hezbollah-protests-expand-and-eisenkot-approves-october-7-inquiry/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:12:17+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bba2b01e34f3",
+      "title": "Trump says Turkey to get F-35s after agreeing to ditch Russian missile systems",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/trump-says-turkey-to-get-f-35s-after-agreeing-to-ditch-russian-missile-systems/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T05:21:49+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4c58f28ffd26",
+      "title": "Sheikh Abdullah bin Zayed condemns Iranian drone attack on Kuwait in call with country's foreign minister",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-abdullah-bin-zayed-condemns-iranian-drone-attack-on-kuwait-in-call-with-countrys-foreign-minister/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T04:30:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7d1e2c1cbfa5",
+      "title": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T04:17:30+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "842d0e08f781",
+      "title": "PSG vs Mamelodi Sundowns: Everything you need to know about 2026 Fifa Intercontinental Cup final",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/15/psg-vs-mamelodi-sundowns-everything-you-need-to-know-about-2026-fifa-intercontinental-cup-final/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T04:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "70bdc784e2c0",
+      "title": "On AI, the G20 is facing its Hogwarts moment",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/15/g20-summit-miami-ai-artificial-intelligence-debate/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T04:00:00+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cdf241483318",
+      "title": "Red Sea shipping grows but remains below pre-2023 Houthi attack levels",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/red-sea-shipping-grows-but-remains-below-pre-2023-houthi-attack-levels/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9328d85f5f01",
+      "title": "Gazans say 'nothing has stopped the killing' under new Israeli government",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/gazans-say-nothing-has-stopped-the-killing-under-new-israeli-government/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "81dc4e867271",
+      "title": "Enzo Fernandez: Zabaleta backs Manchester City's record signing to silence critics over £125m fee",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/15/enzo-fernandez-zabaleta-backs-manchester-citys-record-signing-to-silence-critics-over-125m-fee/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "041156ffa3ba",
+      "title": "Why slowing the AI race is not enough to make businesses safer",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/2026/12/15/why-slowing-the-ai-race-is-not-enough-to-make-businesses-safer/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T03:00:00+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "df585d28452a",
+      "title": "UK appoints conflict expert as new Syria envoy",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/15/uk-appoints-conflict-expert-as-new-syria-envoy/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T02:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8d6d443389c6",
+      "title": "Cartoon for December 15, 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/cartoon/2026/12/15/meta-whatsapp-instagram-facebook-disruptions-outage/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T00:01:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "789374abf0a3",
+      "title": "What trade deals has the US signed at the G20?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/14/what-trade-deals-has-the-us-signed-at-the-g20/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T23:33:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "83bc42f18f99",
+      "title": "UN chief leaving with 'heavy heart' as 'impunity' reigns in the world",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T22:47:45+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "15765fd912b7",
+      "title": "Trump seeks to project global leadership at G20 amid unresolved conflicts",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/14/trump-seeks-to-project-global-leadership-at-g20-amid-unresolved-conflicts/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T22:46:41+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0964d9f6f3c0",
+      "title": "Morocco appoints its first ambassador to Israel",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T21:16:07+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c6c6ad5c2cd2",
+      "title": "Ukraine war is spreading as civilian casualties reach four-year high, UN warns",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/14/ukraine-war-is-spreading-as-civilian-casualties-reach-four-year-high-un-warns/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T20:24:05+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "edfd8b37b144",
+      "title": "Kodak decision to start making microfilm again welcome amid cyber-attack fears",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/15/is-kodak-bringing-back-microfilm/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-14T20:23:53+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6faf52558347",
+      "title": "Middle East war: Saudi Arabia intercepts Houthi missile as Trump pushes Israel ties",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T02:47:20+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9f2f6f6481b7",
+      "title": "ECB-Afghanistan cricket row threatens players' English careers",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/cricket/ecb-afghanistan-cricket-row-threatens-players-english-careers-1.500784374",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:56:29+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7beb140898d0",
+      "title": "World Sports Summit 2026: First 10 names announced for second edition",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/world-sports-summit-2026-first-10-names-announced-for-second-edition-1.500784347",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:51:44+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "653a6b6fa29a",
+      "title": "King trailer: Shah Rukh Khan, Suhana take on Anil Kapoor, Abhishek Bachchan",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/bollywood/king-trailer-shah-rukh-khan-suhana-take-on-anil-kapoor-abhishek-bachchan-1.500784336",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:42:10+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bf318f742549",
+      "title": "India: Man accused of strangling wife with veil before slitting her throat",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/india/india-man-accused-of-strangling-wife-with-veil-before-slitting-her-throat-1.500784332",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:39:30+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ba091c1fa8ef",
+      "title": "Kuwait jails employee for 10 years over KD136,000 in unlawfully collected salaries",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/kuwait/kuwait-jails-employee-for-10-years-over-kd136000-in-unlawfully-collected-salaries-1.500784258",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:32:29+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a441c8fea123",
+      "title": "QYRO brings the personal robotics revolution closer home",
+      "summary": "",
+      "link": "https://gulfnews.com/business/corporate-news/qyro-brings-the-personal-robotics-revolution-closer-home-1.500784312",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:22:08+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8e20556745b7",
+      "title": "Ketan Agarwal murder case: Fiancée and boyfriend pushed businessman off cliff, prosecutor tells court",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/india/ketan-agarwal-murder-case-fianc%C3%A9e-and-boyfriend-pushed-businessman-off-cliff-prosecutor-tells-court-1.500784307",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:21:29+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "31033d061bba",
+      "title": "Mahesh Bhupathi opens up about extramarital affairs during his first marriage before marrying Lara Dutta",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/tennis/mahesh-bhupathi-opens-up-about-extramarital-affairs-during-his-first-marriage-before-marrying-lara-dutta-1.500784293",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T08:12:26+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "03e11c454ae9",
+      "title": "Aster builds on 40 years of care with a focus on prevention",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/health/aster-builds-on-40-years-of-care-with-a-focus-on-prevention-1.500783247",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:43:26+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1d087ecd2d64",
+      "title": "Dunesday has $590 million in presales. But can it match Barbenheimer's cultural reset?",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/dunesday-has-590-million-in-presales-but-can-it-match-barbenheimers-cultural-reset-1.500784209",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:16:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "82a34f9f5ace",
+      "title": "Indian actor-influencer Amaljith found dead on railway tracks",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/indian-actor-influencer-amaljith-found-dead-on-railway-tracks-1.500784255",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:16:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c26da142ae60",
+      "title": "Marcos approves $312 year-end incentive for state workers, contractual staff to get gratuity pay, too",
+      "summary": "",
+      "link": "https://gulfnews.com/world/asia/philippines/marcos-approves-312-year-end-incentive-for-state-workers-contractual-staff-to-get-gratuity-pay-too-1.500783996",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T07:16:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "93bd0d2ece4c",
+      "title": "UK warns over Iran chemical weapons reports as Gulf attacks escalate",
+      "summary": "",
+      "link": "https://gulfnews.com/world/europe/uk-warns-over-iran-chemical-weapons-reports-as-gulf-attacks-escalate-1.500784183",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T06:45:51+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 2
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 4
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 1
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 1
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 0
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
