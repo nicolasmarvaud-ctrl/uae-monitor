@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-16T03:01:30.007278+00:00",
-  "generated_at_cet": "2026-12-16 04:01",
-  "total_articles": 52,
+  "generated_at": "2026-12-16T05:36:23.357674+00:00",
+  "generated_at_cet": "2026-12-16 06:36",
+  "total_articles": 63,
   "sources_fetched": 26,
   "articles": [
     {
-      "id": "eca83ecf531d",
-      "title": "Tributes pour in for UAE schoolgirl who died of cardiac arrest in Abu Dhabi",
+      "id": "9a952eb7f4f8",
+      "title": "Emirati minister says business world 'can count on UAE' as non-oil trade nears Dh3 trillion",
       "summary": "",
-      "link": "https://gulfnews.com/uae/tributes-pour-in-for-uae-schoolgirl-who-died-of-cardiac-arrest-in-abu-dhabi-1.500785219",
-      "source": "Gulf News",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-has-concluded-more-than-40-cepas-as-non-oil-trade-nears-dh3-trillion/",
+      "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-16T01:30:00+00:00",
+      "published": "2026-12-15T22:52:17+00:00",
       "sectors": [],
       "bilateral_score": 4,
       "relevance_score": 4
     },
     {
-      "id": "869ff5a02e6d",
-      "title": "My Business: From cluttered Dubai balconies to a booming start-up, The Code is reinventing storage in UAE",
+      "id": "aa1f2804071c",
+      "title": "Dubai to London by car: How one UAE resident drove 9,000km across 13 countries in 16 days",
       "summary": "",
-      "link": "https://gulfnews.com/business/my-business-from-cluttered-dubai-balconies-to-a-booming-start-up-the-code-is-reinventing-storage-in-uae-1.500784982",
+      "link": "https://gulfnews.com/uae/dubai-to-london-by-car-how-one-uae-resident-drove-9000km-across-13-countries-in-16-days-1.500785484",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-16T00:00:00+00:00",
+      "published": "2026-12-16T04:54:38+00:00",
       "sectors": [],
       "bilateral_score": 4,
       "relevance_score": 4
@@ -39,6 +39,25 @@
       "source_lang": "fr",
       "category": "french",
       "published": "2026-12-07T21:56:27+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "e80afd08a9c1",
+      "title": "AD Ports delists from ADX after L'imad acquisition",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/16/ad-ports-delists-from-adx-after-limad-acquisition/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:36:17+00:00",
       "sectors": [
         {
           "id": "logistics",
@@ -69,18 +88,18 @@
       "relevance_score": 3
     },
     {
-      "id": "56f5f023bbac",
-      "title": "AI used in a third of all UAE online fraud, analysts find",
+      "id": "47693f2b861d",
+      "title": "AD Ports delists from ADX after L'imad completes buyout",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/ai-used-in-one-third-of-uae-online-fraud-analysts-find/",
-      "source": "The National",
+      "link": "https://gulfnews.com/business/markets/ad-ports-delists-from-adx-after-limad-completes-buyout-1.500785488",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T10:34:59+00:00",
+      "published": "2026-12-16T04:29:16+00:00",
       "sectors": [
         {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
+          "id": "logistics",
+          "label": "Logistics",
           "score": 1
         }
       ],
@@ -88,18 +107,18 @@
       "relevance_score": 3
     },
     {
-      "id": "ba28754800b3",
-      "title": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
+      "id": "7e6e9d56c158",
+      "title": "AI fuels counterfeit trade as Dubai calls for stronger IP protection",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
-      "source": "The National",
+      "link": "https://gulfnews.com/uae/dubai/ai-fuels-counterfeit-trade-as-dubai-calls-for-stronger-ip-protection-1.500785316",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T10:30:04+00:00",
+      "published": "2026-12-16T03:00:27+00:00",
       "sectors": [
         {
-          "id": "food_security",
-          "label": "Food Security",
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
           "score": 1
         }
       ],
@@ -120,6 +139,19 @@
       "relevance_score": 2
     },
     {
+      "id": "4e7ab29c25c2",
+      "title": "Dune: Part Three and the UAE talent helping bring Arrakis to life",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/2026/12/16/dune-part-three-and-the-uae-talent-helping-bring-arrakis-to-life/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:03:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
       "id": "d54f4c7682d3",
       "title": "UN recognises UAE's Shees among best tourism villages of 2026",
       "summary": "",
@@ -128,19 +160,6 @@
       "source_lang": "en",
       "category": "uae",
       "published": "2026-12-16T02:00:01+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "b8cbbf0e9ef7",
-      "title": "UAE has concluded more than 40 Cepas as non-oil trade nears Dh3 trillion",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-has-concluded-more-than-40-cepas-as-non-oil-trade-nears-dh3-trillion/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-15T22:52:17+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
@@ -198,27 +217,105 @@
       "relevance_score": 2
     },
     {
-      "id": "b05db7018317",
-      "title": "What to watch this weekend in UAE cinemas and OTT: Avengers Doomsday, Dune 3 and Ramayana",
+      "id": "0362a64c611b",
+      "title": "Wait or send? UAE expats eye rupee INR, PHP and PKR movements",
       "summary": "",
-      "link": "https://gulfnews.com/entertainment/what-to-watch-this-weekend-in-uae-cinemas-and-ott-avengers-doomsday-dune-3-and-ramayana-1.500784411",
+      "link": "https://gulfnews.com/business/markets/wait-or-send-uae-expats-eye-rupee-inr-php-and-pkr-movements-1.500751826",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-16T02:00:00+00:00",
+      "published": "2026-11-18T08:38:46+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
     },
     {
-      "id": "56cf8cd9f245",
-      "title": "The UAE’s next growth test is building globally competitive companies",
+      "id": "63cfdeefcd39",
+      "title": "UAE’s ODI status in jeopardy after loss to Kuwait in ICC 2027 World Cup qualifier play-off",
       "summary": "",
-      "link": "https://gulfnews.com/opinion/op-eds/the-uaes-next-growth-test-is-building-globally-competitive-companies-1.500785087",
+      "link": "https://gulfnews.com/sport/cricket/uaes-odi-status-in-jeopardy-after-loss-to-kuwait-in-icc-2027-world-cup-qualifier-play-off-1.500785545",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-16T01:16:00+00:00",
+      "published": "2026-12-16T05:18:58+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "321625c66365",
+      "title": "Sharjah Police launches Ebtasim card with benefits from 775 partners",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/sharjah/sharjah-police-launches-ebtasim-card-with-benefits-from-775-partners-1.500785432",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:32:50+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b6a5910827c5",
+      "title": "UAE: Boy, 9, suffers facial fractures in Liwa quad bike crash",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/emergencies/uae-boy-9-suffers-facial-fractures-in-liwa-quad-bike-crash-1.500785362",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:11:28+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "ea13247ece33",
+      "title": "Dubai court rules parents can share custody without formal agreement",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/dubai-court-rules-parents-can-share-custody-without-formal-agreement-1.500785185",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:05:09+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "3b8e85746037",
+      "title": "What happens after winning Big Ticket? UAE expats share their stories",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/what-happens-after-winning-big-ticket-uae-expats-share-their-stories-1.500785287",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:05:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "da29e835a365",
+      "title": "UAE weather: Three days of rainfall, and sharp temperature drop forecast",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/weather/uae-weather-three-days-of-rainfall-and-sharp-temperature-drop-forecast-1.500785423",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:02:52+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "f1aa288445da",
+      "title": "Bharat J. Mehra's 58th birthday takes centre stage in Dubai with Bollywood superstars and business icons",
+      "summary": "",
+      "link": "https://gulfnews.com/business/corporate-news/bharat-j-mehras-58th-birthday-takes-centre-stage-in-dubai-with-bollywood-superstars-and-business-icons-1.500784830",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:00:00+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
@@ -237,6 +334,84 @@
       "relevance_score": 2
     },
     {
+      "id": "563d45e906c7",
+      "title": "Nvidia sinks 50% from peak as questions on Jensen Huang's future spooks investors",
+      "summary": "(Bloomberg) -- The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang.",
+      "link": "https://www.thenationalnews.com/business/markets/2026/12/16/nvidia-sinks-50-from-peak-as-questions-on-jensen-huangs-future-spooks-investors/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T05:28:35+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "08e60aedd662",
+      "title": "Middle East latest: Drone hits oil tanker in Iraqi waters",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/16/live-iran-war-houthis-saudi-arabia/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T05:07:16+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "682b070d2d00",
+      "title": "Imane Khelif makes emotional return with Paris TKO on pro debut: 'I suffered a lot'",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/combat-sports/2026/12/16/imane-khelif-makes-emotional-return-with-paris-tko-on-pro-debut-i-suffered-a-lot/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T04:57:06+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c408833c6ca8",
+      "title": "Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/travel/2026/11/12/uae-dubai-abu-dhabi-flights-status/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T04:51:33+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0eea1e7bd016",
+      "title": "The protests in Lebanon are a sign of Hezbollah’s limitations, not strengths",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/16/lebanon-hezbollah-protests-beirut/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T04:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4aff3217a148",
+      "title": "Oscars 2027: Gaza documentary Naza and four films by Arab directors make shortlists",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/16/oscars-2027-shortlist-naza-close-your-eyes-hind-arab/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:22:56+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
       "id": "6b7bbc9e791c",
       "title": "Arab tennis in 2026: Jabeur's new chapter, Sherif's revival, rising stars and injury heartbreak",
       "summary": "",
@@ -250,8 +425,8 @@
       "relevance_score": 1
     },
     {
-      "id": "f069eee9c11d",
-      "title": "The G20 summit shows co-operation can survive a changing world",
+      "id": "0aca63f4a869",
+      "title": "The G20 Summit shows co-operation can survive a changing world",
       "summary": "",
       "link": "https://www.thenationalnews.com/opinion/editorial/2026/12/16/g20-us-uae-globalisation-world-economy/",
       "source": "The National",
@@ -432,80 +607,247 @@
       "relevance_score": 1
     },
     {
-      "id": "f513e9074010",
-      "title": "Frankenstein in Baghdad author Ahmed Saadawi on 2027 International Prize for Arabic Fiction longlist",
+      "id": "313c5ebcca3f",
+      "title": "Apple releases iOS 27.3: 10 new features every iPhone user should know",
       "summary": "",
-      "link": "https://www.thenationalnews.com/arts-culture/books/2026/12/15/frankenstein-in-baghdad-author-ahmed-saadawi-on-2027-international-prize-for-arabic-fiction-longlist/",
-      "source": "The National",
+      "link": "https://gulfnews.com/technology/apple-releases-ios-273-10-new-features-every-iphone-user-should-know-1.500785489",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T12:47:04+00:00",
+      "published": "2026-12-16T05:11:33+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "7bab4c821771",
-      "title": "Beirut blast prosecutor issues summons to 30 former officials including ex-PM",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/beirut-blast-prosecutor-issues-summons-to-30-former-officials-including-ex-pm/",
-      "source": "The National",
+      "id": "0d53ea96bb04",
+      "title": "India coal mine blast toll rises to 18: authorities",
+      "summary": "India coal mine blast toll rises to 18, dozens missing: authorities",
+      "link": "https://gulfnews.com/world/asia/india/india-coal-mine-blast-toll-rises-to-18-dozens-missing-authorities-1.500785503",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T12:00:54+00:00",
+      "published": "2026-12-16T04:49:15+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "c3e8ba521acb",
-      "title": "EU seeks 'new footing' in relations with Israel",
+      "id": "1728101e7a90",
+      "title": "Middle East war: Iran moves to challenge US blockade as tankers hit in Hormuz",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/eu-seeks-new-footing-in-relations-with-israel/",
-      "source": "The National",
+      "link": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T11:15:44+00:00",
+      "published": "2026-12-16T02:49:12+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "d45b91d3ce80",
-      "title": "Manus on Markets: A year of market turmoil – what comes next?",
+      "id": "c6f4b763fc0f",
+      "title": "A title commands respect, character earns it",
       "summary": "",
-      "link": "https://www.thenationalnews.com/business/markets/2026/12/15/manus-on-markets-2026-a-year-of-market-turmoil-what-comes-next/",
-      "source": "The National",
+      "link": "https://gulfnews.com/opinion/op-eds/a-title-commands-respect-character-earns-it-1.500785091",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T10:13:52+00:00",
+      "published": "2026-12-16T04:12:00+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "62e072973e02",
-      "title": "Endangered birds of prey found on sale in Middle East markets",
+      "id": "98d37c42a0fc",
+      "title": "Trump open to AI safety talks with China but rejects global regulation",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/endangered-birds-of-prey-found-on-sale-in-middle-east-markets/",
-      "source": "The National",
+      "link": "https://gulfnews.com/world/americas/trump-open-to-ai-safety-talks-with-china-but-rejects-global-regulation-1.500785471",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T10:00:00+00:00",
+      "published": "2026-12-16T04:08:10+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3278e5069927",
+      "title": "Egyptian man stabbed to death by wife after dispute over Umrah trip with mother",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/egyptian-man-stabbed-to-death-by-wife-after-dispute-over-umrah-trip-with-mother-1.500785464",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T04:00:43+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "9527ad3d77f1",
-      "title": "Iran-backed Kataib Hezbollah militia refuses to leave Iraq's Jurf Al Sakhar town",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/15/iraqs-ruling-coalition-backs-al-zaidis-push-to-assert-state-authority/",
-      "source": "The National",
+      "id": "0177e0a96f78",
+      "title": "Olympic champ Imane Khelif wins her first pro bout, more than 2 years after Paris Games controversy",
+      "summary": "Olympic champ Imane Khelif wins her first pro bout, more than 2 years after Paris Games controversy",
+      "link": "https://gulfnews.com/sport/olympic-champ-imane-khelif-wins-her-first-pro-bout-more-than-2-years-after-paris-games-controversy-1.500785355",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-15T08:58:36+00:00",
+      "published": "2026-12-16T03:53:39+00:00",
       "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3f06c79dedef",
+      "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old at their daycare",
+      "summary": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare",
+      "link": "https://gulfnews.com/world/americas/florida-couple-arrested-after-a-raccoon-fatally-mauls-a-4-month-old-at-their-daycare-1.500785275",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:52:29+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ca978d960c7f",
+      "title": "3 injured in plane collision on JFK airport taxiway",
+      "summary": "Three injured in plane collision on JFK airport taxiway",
+      "link": "https://gulfnews.com/business/aviation/3-injured-in-plane-collision-on-jfk-airport-taxiway-1.500784640",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:44:18+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f21c984c9705",
+      "title": "Thailand bids grand farewell to late queen mother Sirikit",
+      "summary": "Thailand bids grand farewell to late queen mother Sirikit",
+      "link": "https://gulfnews.com/world/asia/thailand-bids-grand-farewell-to-late-queen-mother-sirikit-2-1.500785454",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:38:24+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e39282be9eac",
+      "title": "Kuwaiti citizen jailed for three years over AI-generated sectarian Instagram posts",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/kuwait/kuwaiti-citizen-jailed-for-three-years-over-ai-generated-sectarian-instagram-posts-1.500785442",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:31:22+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a3e88d5d36c1",
+      "title": "Jobs most at risk from AI: In the 'line of fire'",
+      "summary": "The jobs in the AI line of fire",
+      "link": "https://gulfnews.com/technology/jobs-most-at-risk-from-ai-in-the-line-of-fire-1.500784039",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:28:02+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "88afa4b14f8e",
+      "title": "Kuwait jails Egyptian doctor for seven years over sexual harassment of sleeping patient",
+      "summary": "",
+      "link": "https://gulfnews.com/world/gulf/kuwait/kuwait-jails-egyptian-doctor-for-seven-years-over-sexual-harassment-of-sleeping-patient-1.500785431",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:12:05+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c5e413385da9",
+      "title": "'The Odyssey' dominates Oscars shortlists",
+      "summary": "&apos;The Odyssey&apos; dominates Oscars shortlists",
+      "link": "https://gulfnews.com/entertainment/hollywood/the-odyssey-dominates-oscars-shortlists-1.500785330",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:03:27+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8b5b0636a47a",
+      "title": "KING: Abhishek Bachchan's arch-villain look gets a big shout-out from sister Shweta, niece Navya",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/bollywood/king-abhishek-bachchans-arch-villain-look-gets-a-big-shout-out-from-sister-shweta-niece-navya-1.500785274",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T03:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b045c9fe22c3",
+      "title": "Video: Barcelona's team bus attacked, windows shattered ahead of 3-0 victory over Zaragoza",
+      "summary": "Barcelona&apos;s team bus attacked and windows shattered ahead of 3-0 victory over Zaragoza",
+      "link": "https://gulfnews.com/sport/football/video-barcelonas-team-bus-attacked-windows-shattered-ahead-of-3-0-victory-over-zaragoza-1.500785339",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-16T02:59:07+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e2fbec230055",
+      "title": "Middle East war: Trump, regional leaders expand Asia-Europe trade corridor as Iran asserts control over Strait of Hormuz",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-15T02:47:20+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
       "bilateral_score": 0,
       "relevance_score": 1
     },
@@ -534,197 +876,16 @@
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
-    },
-    {
-      "id": "853ac41f879c",
-      "title": "Rohit Sharma gets Maharashtra's only tinted-window exemption as state plans VIP crackdown",
-      "summary": "",
-      "link": "https://gulfnews.com/sport/cricket/rohit-sharma-gets-maharashtras-only-tinted-window-exemption-as-state-plans-vip-crackdown-1.500785114",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T02:40:00+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "1d1974a185ab",
-      "title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in Balochistan",
-      "summary": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest",
-      "link": "https://gulfnews.com/world/asia/pakistan/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-balochistan-1.500785342",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T02:38:38+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "caf45f29f9f4",
-      "title": "TSMC to build $22 billion chip factory in Texas: governor",
-      "summary": "TSMC to build $22 bn chip manufacturing factory in Texas: governor",
-      "link": "https://gulfnews.com/technology/tsmc-to-build-22-billion-chip-factory-in-texas-governor-1.500785377",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T02:29:40+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "ce9f6a4f3249",
-      "title": "Filipino Catholics kick off 9-day 'Simbang Gabi' dawn masses ahead of Christmas",
-      "summary": "",
-      "link": "https://gulfnews.com/world/asia/philippines/filipino-catholics-kick-off-9-day-simbang-gabi-dawn-masses-ahead-of-christmas-1.500785403",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T02:08:38+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "e2fbec230055",
-      "title": "Middle East war: Trump, regional leaders expand Asia-Europe trade corridor as Iran asserts control over Strait of Hormuz",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-15T02:47:20+00:00",
-      "sectors": [
-        {
-          "id": "logistics",
-          "label": "Logistics",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "c4ba1722fea2",
-      "title": "Russia, Ukraine swap 500 POWs in first part of 'largest' exchange",
-      "summary": "Russia, Ukraine swap 500 POWs in major exchange",
-      "link": "https://gulfnews.com/world/europe/russia-ukraine-swap-500-pows-in-first-part-of-largest-exchange-1.500784967",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T01:24:04+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "528cb6d964e6",
-      "title": "Trump says Iran's seaborne crude oil exports down to 'zero'",
-      "summary": "",
-      "link": "https://gulfnews.com/world/mena/trump-says-irans-seaborne-crude-oil-exports-down-to-zero-1.500785381",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T01:23:09+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "5d827415c1e9",
-      "title": "Global air travel hits new peak in 2026: World's longest flights, busiest routes revealed",
-      "summary": "",
-      "link": "https://gulfnews.com/business/aviation/global-air-travel-hits-new-peak-in-2026-worlds-longest-flights-busiest-routes-revealed-1.500785022",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T01:00:00+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "ec9d78ae5698",
-      "title": "Barcelona cruise to opening Copa del Rey win",
-      "summary": "Barcelona cruise to opening Copa del Rey win",
-      "link": "https://gulfnews.com/sport/football/barcelona-cruise-to-opening-copa-del-rey-win-1.500785312",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T00:45:35+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "133cf9c3c8d0",
-      "title": "Andrea Bocelli stuns world leaders with unforgettable G20 performance",
-      "summary": "",
-      "link": "https://gulfnews.com/world/americas/andrea-bocelli-stuns-world-leaders-with-unforgettable-g20-performance-1.500785366",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-16T00:38:27+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "733c4eb8c610",
-      "title": "Nvidia shares down 50%, or almost $2.9 trillion, from peak",
-      "summary": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
-      "link": "https://gulfnews.com/business/markets/nvidia-shares-down-50-or-almost-29-trillion-from-peak-1.500785294",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-15T23:31:42+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "395198d78dee",
-      "title": "Trump declares US as world's leading energy supplier amid record exports, production",
-      "summary": "",
-      "link": "https://gulfnews.com/business/energy/trump-declares-us-as-worlds-leading-energy-supplier-amid-record-exports-production-1.500785327",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-15T22:53:07+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "0209ce1d7a79",
-      "title": "Russian missile attack on Kyiv kills seven: mayor",
-      "summary": "Kyiv hit by ballistic missile attacks, several explosions: mayor",
-      "link": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-15T22:29:49+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
     }
   ],
   "sector_summary": {
     "energy": {
       "label": "Energy",
-      "count": 1
+      "count": 0
     },
     "ai_tech": {
       "label": "AI & New Technologies",
-      "count": 2
+      "count": 5
     },
     "climate": {
       "label": "Climate Transition",
@@ -732,11 +893,11 @@
     },
     "food_security": {
       "label": "Food Security",
-      "count": 1
+      "count": 0
     },
     "logistics": {
       "label": "Logistics",
-      "count": 2
+      "count": 4
     },
     "aeronautics": {
       "label": "Aeronautics",
