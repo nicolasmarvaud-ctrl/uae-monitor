@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T14:30:15.352154+00:00",
-  "generated_at_cet": "2026-12-17 15:30",
-  "total_articles": 63,
+  "generated_at": "2026-12-17T17:41:23.656047+00:00",
+  "generated_at_cet": "2026-12-17 18:41",
+  "total_articles": 53,
   "sources_fetched": 26,
   "articles": [
     {
@@ -24,19 +24,6 @@
       "relevance_score": 6
     },
     {
-      "id": "52c86098a3ff",
-      "title": "Emirati artist to create Dubai sculpture inspired by President Sheikh Mohamed",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/arts-culture/art-design/2026/12/17/emirati-artist-to-create-dubai-sculpture-inspired-by-president-sheikh-mohamed/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T05:59:17+00:00",
-      "sectors": [],
-      "bilateral_score": 4,
-      "relevance_score": 4
-    },
-    {
       "id": "2a9d4631ba87",
       "title": "L’empire Bolloré, du papier à la culture en passant par les médias et l’édition",
       "summary": "En 1822, personne n’aurait pu imaginer le destin des papeteries d’Odet, spécialisées dans les papiers ultra-fins. Quand Vincent Bolloré en prend la direction en 1981, il s’intéresse à la logistique et aux transports. Le groupe est présent dans 42 ports africains. Le Breton rachète ensuite des médias : télé, radio, presse écrite. Son appétit s’étend à la communication avec Havas et à l’édition, via Hachette. Il investit aussi dans la musique avec Universal et le cinéma via Canal+ et UGC.",
@@ -56,37 +43,18 @@
       "relevance_score": 3
     },
     {
-      "id": "e5c936ba8dba",
-      "title": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
+      "id": "36c02ce10343",
+      "title": "How SHEALTH AI is shaping the future of intelligent healthcare in the UAE",
       "summary": "",
-      "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T05:36:30+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 2,
-      "relevance_score": 3
-    },
-    {
-      "id": "24fd3a9e243f",
-      "title": "ADNOC Gas to advance expansion in 2027 as it targets higher dividends",
-      "summary": "",
-      "link": "https://gulfnews.com/business/energy/adnoc-gas-to-advance-expansion-in-2027-as-it-targets-higher-dividends-1.500787429",
+      "link": "https://gulfnews.com/gn-focus/how-shealth-ai-is-shaping-the-future-of-intelligent-healthcare-in-the-uae-1.500787687",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-17T12:02:42+00:00",
+      "published": "2026-12-17T14:31:03+00:00",
       "sectors": [
         {
-          "id": "energy",
-          "label": "Energy",
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
           "score": 1
         }
       ],
@@ -198,14 +166,66 @@
       "relevance_score": 2
     },
     {
-      "id": "a71d2e329913",
-      "title": "Moeen Ali hails ‘best in the world’ Sunil Narine after Abu Dhabi Knight Riders seal ILT20 final spot",
+      "id": "4d19e329d3cc",
+      "title": "UAE launches seventh World's Coolest Winter campaign, uniting seven emirates as one family destination",
       "summary": "",
-      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/17/moeen-ali-hails-best-in-the-world-sunil-narine-after-abu-dhabi-knight-riders-seal-ilt20-final-spot/",
-      "source": "The National",
+      "link": "https://gulfnews.com/uae/uae-launches-seventh-worlds-coolest-winter-campaign-uniting-seven-emirates-as-one-family-destination-1.500787861",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-17T04:55:27+00:00",
+      "published": "2026-12-17T17:23:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "908f63476f44",
+      "title": "Hatta border crossing sees 3.6 million travellers in Dubai in 2026",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/hatta-border-crossing-sees-36-million-travellers-in-dubai-in-2026-1.500787823",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T17:20:09+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "0339305eea07",
+      "title": "UAE residents’ update: Tanker attacks, Iran warning and economic impact of Middle East conflict",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/uae-residents-update-tanker-attacks-iran-warning-and-economic-impact-of-middle-east-conflict-1.500787780",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T16:18:59+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "192d6d9edc93",
+      "title": "Abu Dhabi Islamic Bank shares to begin trading on ADX on December 18",
+      "summary": "",
+      "link": "https://gulfnews.com/business/banking/abu-dhabi-islamic-bank-shares-to-begin-trading-on-adx-on-december-18-1.500787723",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T14:54:44+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "cb863e8319f9",
+      "title": "Dubai proposes 75% cut in minimum capital for some investment firms",
+      "summary": "",
+      "link": "https://gulfnews.com/business/markets/dubai-proposes-75-cut-in-minimum-capital-for-some-investment-firms-1.500787692",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T14:25:48+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
@@ -276,123 +296,6 @@
       "relevance_score": 2
     },
     {
-      "id": "be84bf905f94",
-      "title": "Liwa International Festival 2027: A spectacular blend of motorsport, heritage, and family fun in the UAE desert",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/abu-dhabi/liwa-international-festival-2027-a-spectacular-blend-of-motorsport-heritage-and-family-fun-in-the-uae-desert-1.500787578",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T13:16:52+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "31cb575f7f01",
-      "title": "From Renters to Buyers: How to capture the UAE’s most motivated movers",
-      "summary": "",
-      "link": "https://gulfnews.com/gn-focus/company-news/from-renters-to-buyers-how-to-capture-the-uaes-most-motivated-movers-1.500787483",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:31:14+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "1daa79263781",
-      "title": "Dubai ranked world’s cleanest city for seventh consecutive year",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/government/dubai-ranked-worlds-cleanest-city-for-seventh-consecutive-year-1.500787471",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:28:52+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "b267724124c2",
-      "title": "Dubai announces New Year holiday for government employees",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/dubai-announces-new-year-holiday-for-government-employees-2-1.500787457",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:20:35+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "a4e282107765",
-      "title": "UAE launches unified digital service for document issuance and attestation",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/government/uae-launches-unified-digital-service-for-document-issuance-and-attestation-1.500787420",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:12:47+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "83ade9e8a7c7",
-      "title": "King’s College Hospital Dubai removes rare brain tumour in two-year-old boy",
-      "summary": "",
-      "link": "https://gulfnews.com/business/corporate-news/kings-college-hospital-dubai-removes-rare-brain-tumour-in-two-year-old-boy-1.500787448",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:09:12+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "828c977d9fb7",
-      "title": "Dubai scraps 20km/h speed buffer: Which roads will have higher speed limits in 2027?",
-      "summary": "",
-      "link": "https://gulfnews.com/living-in-uae/transport/dubai-scraps-20kmh-speed-buffer-which-roads-will-have-higher-speed-limits-in-2027-1.500787363",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T11:56:39+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "716e09263945",
-      "title": "Fifa Best Awards to go online as Dubai's new football awards ceremony pushed to 2027",
-      "summary": "",
-      "link": "https://gulfnews.com/sport/football/fifa-best-awards-to-go-online-as-dubais-new-football-awards-ceremony-pushed-to-2027-1.500787378",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T11:55:41+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "45386eae242c",
-      "title": "Louvre Abu Dhabi to host winter camp exploring history of board games on 21st December",
-      "summary": "Louvre Abu Dhabi to host winter camp exploring history of board games on 21st December",
-      "link": "https://gulfnews.com/uae/louvre-abu-dhabi-to-host-winter-camp-exploring-history-of-board-games-on-21st-december-1.500787276",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T11:53:01+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
       "id": "680a84e3e991",
       "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
       "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its [&#8230;] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews .",
@@ -419,10 +322,140 @@
       "relevance_score": 1
     },
     {
-      "id": "ecdabaa3055f",
-      "title": "Howard Lutnick faces hostile Senate questioning amid Nvidia chip controversy",
+      "id": "75e35a4a0486",
+      "title": "Two Iranians jailed for spying in UK",
       "summary": "",
-      "link": "https://www.thenationalnews.com/future/technology/2026/12/17/howard-lutnick-testimony-denies/",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/17/two-iranians-jailed-for-spying-in-uk/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T17:35:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5e53f5dba6ea",
+      "title": "The stories that defined 2026",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/editors-briefing-live-stories-that-shaped-2026/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T16:35:34+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f4fbf50b7b6a",
+      "title": "Middle East latest: Iran strikes at least eight oil tankers in 24 hours",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/live-us-iran-war-strikes-tankers-basra-uae-fujairah-hormuz/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T16:21:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cec146e38792",
+      "title": "UN Security Council votes to renew Golan peacekeeping force",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T16:19:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "75fd49034500",
+      "title": "Trump to host Israeli Prime Minister Gadi Eisenkot in Florida next week",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/17/trump-to-host-israeli-prime-minister-gadi-eisenkot-in-florida-next-week/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T16:12:36+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f8c236962b50",
+      "title": "Iraq's Counter-Terrorism Service seizes 181 drones from Baghdad warehouses",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/iraqs-counter-terrorism-service-seizes-181-drones-from-baghdad-warehouses/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T15:50:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3436fe26ba23",
+      "title": "US Congress moves to override Trump's veto of Epstein bill",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/17/us-congress-moves-to-override-trumps-veto-of-epstein-bill/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T15:43:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "147e3136b5f8",
+      "title": "Protests in Yemen's Taiz as UN warns of humanitarian catastrophe",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T15:28:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bf7b42843ad9",
+      "title": "Why Iraq's 'crazy' oilfield keeps changing hands",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/17/why-iraqs-crazy-oilfield-keeps-changing-hands/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T14:58:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2955228c42ea",
+      "title": "ADIB shares from Dh1.75bn rights issue expected to start trading on Friday",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/banking/2026/12/17/adib-shares-from-dh175bn-rights-issue-expected-to-begin-trading-on-friday/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T14:32:25+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ab7885e5064b",
+      "title": "Lutnick blames Biden administration for Nvidia chips ending up in China",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/17/lutnick-biden-jensen-huang-starstruck/",
       "source": "The National",
       "source_lang": "en",
       "category": "uae",
@@ -529,25 +562,6 @@
       "relevance_score": 1
     },
     {
-      "id": "d6167a9372a0",
-      "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/live-iran-war-saudi-arabia-jazan-attack/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T08:49:34+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
       "id": "1ad5915b5bfe",
       "title": "Manus on Markets: Hormuz attacks fuel fresh oil market fears",
       "summary": "",
@@ -593,97 +607,53 @@
       "relevance_score": 1
     },
     {
-      "id": "8b91bba3ec6a",
-      "title": "AI chip thefts mount as police recover $200m in stolen Nvidia hardware",
-      "summary": "Recovery comes as US Commerce Secretary Howard Lutnick faces Senate questions over chip smuggling and export controls",
-      "link": "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T06:14:50+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "2c2c6680580b",
-      "title": "Canada spy chief says Toronto shootings bear Iran 'hallmarks'",
+      "id": "2e9962a1fd6c",
+      "title": "Middle East war: Saudi Arabia intercepts two Houthi ballistic missiles as drones hit tankers off Iraq",
       "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/17/canada-spy-chief-says-toronto-shootings-bear-iran-hallmarks/",
-      "source": "The National",
+      "link": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-17T05:41:14+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "7d74259d77d1",
-      "title": "Oil prices climb for a second day as tanker attacks spread across the Gulf",
-      "summary": "Brent rises about 5.5 per cent over two sessions as strikes hit vessels off Iraq, Saudi Arabia and Djibouti",
-      "link": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T05:07:55+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "00db42a20172",
-      "title": "From husky sledging to snowshoeing: St Moritz beyond the ski slopes",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/travel/2026/12/17/from-husky-sledging-to-snowshoeing-st-moritz-beyond-the-ski-slopes/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T04:38:03+00:00",
+      "published": "2026-12-17T03:40:09+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "ee138e13513f",
-      "title": "Borderless talent: How open labour markets can continue to lend the Gulf a competitive advantage",
+      "id": "1475932a2f12",
+      "title": "House votes 415-5 to override Trump veto on Epstein files bill",
       "summary": "",
-      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/17/gulf-gcc-labour-remote-working-economies-china-us/",
-      "source": "The National",
+      "link": "https://gulfnews.com/world/americas/house-votes-415-5-to-override-trump-veto-on-epstein-files-bill-1.500787824",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-17T04:00:00+00:00",
+      "published": "2026-12-17T16:27:52+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "726e0bf4fd8e",
-      "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
-      "source": "The National",
+      "id": "c441c9603ea9",
+      "title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
+      "summary": "EU fines TikTok 1.9 bn euros for &apos;harmful impact&apos; on users",
+      "link": "https://gulfnews.com/world/europe/eu-fines-tiktok-19-bn-euros-over-harmful-design-1.500787351",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-17T03:55:28+00:00",
+      "published": "2026-12-17T15:01:40+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c72aa7a54664",
+      "title": "Tesla Cybercab enters Miami Beach walkway, no injuries reported",
+      "summary": "",
+      "link": "https://gulfnews.com/world/americas/tesla-cybercab-enters-miami-beach-walkway-no-injuries-reported-1.500787693",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-17T14:38:22+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
@@ -758,158 +728,16 @@
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
-    },
-    {
-      "id": "2e9962a1fd6c",
-      "title": "Middle East war: Saudi Arabia intercepts two Houthi ballistic missiles as drones hit tankers off Iraq",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T03:40:09+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "aeb0bee49834",
-      "title": "Andy Burnham: UK will abolish unelected House of Lords before 2030",
-      "summary": "",
-      "link": "https://gulfnews.com/world/europe/andy-burnham-uk-will-abolish-unelected-house-of-lords-before-2030-1.500787557",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T13:03:17+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "09d7a8cdb078",
-      "title": "Europe bound? Border queues could cost you your flight",
-      "summary": "",
-      "link": "https://gulfnews.com/business/europe-bound-border-queues-could-cost-you-your-flight-1.500787469",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:41:35+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "0af18325bc08",
-      "title": "Aster DM Healthcare celebrates 40 wears with new vision for health and longevity",
-      "summary": "",
-      "link": "https://gulfnews.com/gn-focus/company-news/aster-dm-healthcare-celebrates-40-wears-with-new-vision-for-health-and-longevity-1.500787502",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:40:59+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "e28421af5ad5",
-      "title": "Telugu actress Poojitha Jonnalagadda dies at 50; son shares heartfelt tribute",
-      "summary": "",
-      "link": "https://gulfnews.com/entertainment/south-indian/telugu-actress-poojitha-jonnalagadda-dies-at-50-son-shares-heartfelt-tribute-1.500787470",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:27:06+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "412f4c212b23",
-      "title": "Sabarimala booking system manipulated, SIT finds",
-      "summary": "",
-      "link": "https://gulfnews.com/world/asia/india/sabarimala-booking-system-manipulated-sit-finds-1.500787472",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:24:16+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "eda0d43d173c",
-      "title": "EZVIZ announces EP8 Ultra Video Doorbell with dual-camera monitoring and AI detection",
-      "summary": "",
-      "link": "https://gulfnews.com/friday/ezviz-announces-ep8-ultra-video-doorbell-with-dual-camera-monitoring-and-ai-detection-1.500787466",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:22:32+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "4de142b86fbf",
-      "title": "Indian-origin man kills wife, daughter in US tragedy",
-      "summary": "",
-      "link": "https://gulfnews.com/world/asia/india/indian-origin-man-kills-wife-daughter-in-us-tragedy-1.500787447",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:08:43+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "ec37b28c7bfe",
-      "title": "Are you chasing glowing skin in all the wrong ways?",
-      "summary": "",
-      "link": "https://gulfnews.com/best-buys/BestBuys-lifestyle/are-you-chasing-glowing-skin-in-all-the-wrong-ways-1.500785657",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T12:00:00+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "f6bc7e46a961",
-      "title": "Zoho: GCC Enterprises can scale AI investments by leveraging existing systems",
-      "summary": "",
-      "link": "https://gulfnews.com/gn-focus/company-news/zoho-gcc-enterprises-can-scale-ai-investments-by-leveraging-existing-systems-1.500787364",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-17T11:31:46+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
     }
   ],
   "sector_summary": {
     "energy": {
       "label": "Energy",
-      "count": 6
+      "count": 2
     },
     "ai_tech": {
       "label": "AI & New Technologies",
-      "count": 6
+      "count": 3
     },
     "climate": {
       "label": "Climate Transition",
