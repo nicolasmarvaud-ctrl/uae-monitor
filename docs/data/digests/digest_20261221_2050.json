@@ -1,0 +1,623 @@
+{
+  "generated_at": "2026-12-21T20:50:57.737236+00:00",
+  "generated_at_cet": "2026-12-21 21:50",
+  "total_articles": 43,
+  "sources_fetched": 26,
+  "articles": [
+    {
+      "id": "a132d1d4772a",
+      "title": "Etihad Airways introduces converted A330-200 freighter to optimise 777F network",
+      "summary": "Abu Dhabi-based operator returns to cargo twinjet years after shedding new-build A330-200Fs. Middle Eastern carrier Etihad Airways has introduced an Airbus A330-200 converted freighter, expanding its cargo capacity on medium-haul routes. Etihad had previously been a customer for the new-build A330-200F, taking five of the type from 2010, but ultimately withdrew them from its fleet.&#8230; The post Etihad Airways introduces converted A330-200 freighter to optimise 777F network first appeared on F",
+      "link": "https://www.flightglobal.com/fleets/2026/12/etihad-airways-introduces-converted-a330-200-freighter-to-optimise-777f-network/",
+      "source": "FlightGlobal",
+      "source_lang": "en",
+      "category": "international",
+      "published": "2026-12-21T15:46:39+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 2
+        }
+      ],
+      "bilateral_score": 4,
+      "relevance_score": 6
+    },
+    {
+      "id": "561cb13ec048",
+      "title": "UAE issues regulation allowing companies to transfer between free zones and mainland",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/economy/2026/12/21/uae-issues-regulation-allowing-companies-to-transfer-between-free-zones-and-mainland/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T12:03:19+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "14c69a8c4817",
+      "title": "A 175 ans, la maison Bouvet Ladubay continue de buller",
+      "summary": "Juliette Monmousseau, quatrième génération à gérer le domaine, bichonne ses crémants de Loire et saumurs qui en font la réputation et s’exportent aux quatre coins de la planète.",
+      "link": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html",
+      "source": "Le Monde Economie",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-20T17:00:02+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c1e5a2067802",
+      "title": "Publicis a 100 ans : retour sur l&#039;histoire trépidante du leader mondial de la pub",
+      "summary": "Marcel Bleustein-Blanchet n’a que 20 ans lorsqu’il lance son agence de publicité, en 1926. Des journaux au cinéma, en passant par la radio, il a construit un groupe qui, cent ans après, est devenu le leader mondial du secteur.",
+      "link": "https://www.alternatives-economiques.fr/publicis-a-100-ans-retour-sur-l-histoire-trepidante-du-leader-mondial-de-la-pub_19-12-2026",
+      "source": "Alternatives Economiques",
+      "source_lang": "fr",
+      "category": "french",
+      "published": "2026-12-19T05:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "0784c1843257",
+      "title": "Sharjah Ruler approves monument design to mark Shees Village's UN tourism honour",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/sharjah-ruler-approves-monument-design-to-mark-shees-villages-un-tourism-honour/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T18:03:57+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "a2ba4cde4764",
+      "title": "UAE issues travel advisory over delays linked to new Schengen entry system",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/uae-issues-travel-advisory-over-delays-linked-to-new-schengen-entry-system/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T18:02:48+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "b97df207f62f",
+      "title": "Dubai expands workers' maternity benefits and introduces foster care leave",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/dubai-expands-workers-maternity-benefits-and-introduces-foster-care-leave/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T17:45:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c384a30780ad",
+      "title": "The future was here all along for UAE cricket – now young aces need long term backing",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/cricket/2026/12/21/the-future-was-here-all-along-for-uae-cricket-now-young-aces-need-long-term-backing/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:25:46+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "236101296a18",
+      "title": "Seven-day-old baby in Dubai recovers after keyhole surgery for twisted intestine",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/22/seven-day-old-baby-in-dubai-recovers-after-keyhole-surgery-for-twisted-intestine/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:04:45+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "a08ab12f732b",
+      "title": "Abu Dhabi Police warn Liwa International Festival visitors of online scams",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T14:33:15+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "0d0fea8dc378",
+      "title": "Abu Dhabi to begin drone deliveries of medical samples in 2027",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-to-begin-drone-deliveries-of-medical-samples-in-2027/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T13:33:01+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "195bc30adc37",
+      "title": "No finders keepers: Sharjah Ruler issues law requiring lost property to be handed to police within 48 hours",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/21/no-finders-keepers-sharjah-ruler-issues-law-requiring-lost-property-to-be-handed-to-police-within-48-hours/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T11:29:17+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "9fc2597bbf2b",
+      "title": "UAE strongly condemns Houthi attack on Jazan Port",
+      "summary": "UAE strongly condemns Houthi group’s attack on Jazan Port",
+      "link": "https://gulfnews.com/uae/government/uae-strongly-condemns-houthi-attack-on-jazan-port-1.500791948",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T19:13:42+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "94d035a31823",
+      "title": "Rare 1904 photos bring Abu Dhabi’s past to life",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/abu-dhabi/rare-1904-photos-bring-abu-dhabis-past-to-life-1.500791906",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T17:17:11+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "47039947ad8e",
+      "title": "UAE winter solstice 2026: The longest night is here, but brighter days are ahead",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/weather/uae-winter-solstice-2026-the-longest-night-is-here-but-brighter-days-are-ahead-1.500791864",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:43:40+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "611d0cc0b080",
+      "title": "Sharjah truck-bus crash kills 12, injures 31: Latest updates on Emirates Road accident",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/sharjah/sharjah-truck-bus-crash-kills-12-injures-31-latest-updates-on-emirates-road-accident-1.500791724",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T15:04:06+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "680a84e3e991",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its [&#8230;] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews .",
+      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "source": "SpaceNews",
+      "source_lang": "en",
+      "category": "international",
+      "published": "2026-12-09T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "6ea62848b0d7",
+      "title": "The underrated pleasures of an internet radio",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "source": "TechCrunch",
+      "source_lang": "en",
+      "category": "international",
+      "published": "2026-12-20T18:34:00+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "5ee14376f778",
+      "title": "Huang tells Nvidia he's 'all in' as US Congress votes on chip export laws",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T19:55:47+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a11331fb9792",
+      "title": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T19:25:59+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "85dc3fbde6d8",
+      "title": "UN warns of Sudan war drawing in neighbouring countries as fighting intensifies",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T18:47:14+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "664083991c65",
+      "title": "US university remembers killed students on anniversary of Pan Am Lockerbie bombing",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/us/2026/12/21/lockerbie-bombing-pan-am-syracuse-memorial/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T18:26:23+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "24aff6959c97",
+      "title": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:57:28+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4548ad093c4e",
+      "title": "Why one company wants AI agents to have their own phone numbers",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/21/why-one-company-wants-ai-agents-to-have-their-own-phone-numbers/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:54:10+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "86af978b9255",
+      "title": "Iraq says 'drone attack' on civilian car killed four",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T16:11:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "968429e88495",
+      "title": "Alleged crime boss Daniel Kinahan will try to have case against him thrown out",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/europe/2026/12/21/alleged-crime-boss-daniel-kinahan-will-try-to-have-case-against-him-thrown-out/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T15:13:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f3314ea44ac8",
+      "title": "Russian crude output falls to lowest since 2003 after Ukraine strikes refineries",
+      "summary": "Production slid to about 8.5 million bpd in November as drone attacks left about half of the country's refining capacity idle",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/21/russian-crude-output-falls-to-lowest-since-2003-as-ukraine-strikes-refineries/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T15:10:43+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4456476bf2b3",
+      "title": "Saddam Haftar replaces father as eastern Libya's army chief",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T14:26:20+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "6830005baa2c",
+      "title": "The return of war games: Is the UK ready for a military confrontation?",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/21/uk-military-war-games-russia/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T14:00:00+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e3a806ffc854",
+      "title": "I felt seen: Growing up Nubian to the music of Mohamed Mounir",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/21/i-felt-seen-growing-up-nubian-to-the-music-of-mohamed-mounir/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T13:11:21+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "58da2d043302",
+      "title": "Iraqi security forces find oil pipeline breach in Jurf Al Sakhar",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/iraqi-security-forces-find-oil-pipeline-breach-in-jurf-al-sakhar/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T13:09:44+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b179108e2a7a",
+      "title": "Lebanese authorities seek to stem sectarian reprisals after deadly shooting",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanese-authorities-seek-to-stem-sectarian-reprisals-after-deadly-shooting/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T13:00:52+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b25b2ab7cb11",
+      "title": "Tunisian man charged after 12 children go missing on trip to London",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uk/2026/12/21/tunisian-man-charged-after-12-children-go-missing-on-trip-to-london/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T12:25:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f0540895a2c3",
+      "title": "Egypt announces discovery of tombs of Ramses II's son and his mother",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/egypt-announces-discovery-of-tombs-of-ramses-iis-son-and-his-mother/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T12:03:46+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "387f6d6c242d",
+      "title": "Egypt and Israel's leaders speak after three-year silence",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/21/egypt-and-israels-leaders-speak-after-three-year-silence/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T11:18:57+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8083b839cc78",
+      "title": "Remembering Mohamed Mounir, the Nubian singer who reshaped Egyptian pop",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/21/mohamed-mounir-death-remembering-singer-reshaped-egyptian-pop/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T11:06:13+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "2fddd6842be0",
+      "title": "Man United players ratings vs Arsenal: Fernandes 8, Rashford 7, Mount 4",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/sport/football/2026/12/21/man-united-players-ratings-vs-arsenal-fernandes-8-rashford-7-mount-4/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T10:56:09+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "82bed3c94e14",
+      "title": "Middle East buyers drive sales of London’s ‘platinum triangle’ super homes",
+      "summary": "xss capability probe 16433",
+      "link": "https://www.thenationalnews.com/business/property/2026/12/21/middle-east-buyers-drive-sales-of-londons-platinum-triangle-super-homes/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T09:49:44+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "59318de2d23b",
+      "title": "Mohamed Mounir, beloved Egyptian singer known as 'The King', dies aged 72",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/21/popular-egyptian-singer-mohamed-mounir-known-as-the-king-dies-aged-72/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T09:40:56+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "72c985b80718",
+      "title": "British man jailed for life for drugging and raping wife",
+      "summary": "UK man who raped wife in Pelicot-like case to be sentenced",
+      "link": "https://gulfnews.com/world/europe/british-man-jailed-for-life-for-drugging-and-raping-wife-1.500791686",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T19:40:19+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f0f2ac5859b6",
+      "title": "Tunisian teenagers go missing in London; trip organiser charged",
+      "summary": "UK police charge Tunisian after teens go missing in London",
+      "link": "https://gulfnews.com/world/europe/tunisian-teenagers-go-missing-in-london-trip-organiser-charged-1.500791942",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T19:27:15+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "915985a8a2b4",
+      "title": "Middle East war: Saudi port attack, Hormuz ship fires and suspected US strike in Iraq deepen regional tensions",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T02:29:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "485d242352f6",
+      "title": "Gadi Eisenkot seeks fresh start with Donald Trump as Iran tops agenda",
+      "summary": "New Israeli PM seeks to show Trump he&apos;s the right kind of ally",
+      "link": "https://gulfnews.com/world/mena/gadi-eisenkot-seeks-fresh-start-with-donald-trump-as-iran-tops-agenda-1.500791886",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-21T18:12:32+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    }
+  ],
+  "sector_summary": {
+    "energy": {
+      "label": "Energy",
+      "count": 0
+    },
+    "ai_tech": {
+      "label": "AI & New Technologies",
+      "count": 1
+    },
+    "climate": {
+      "label": "Climate Transition",
+      "count": 0
+    },
+    "food_security": {
+      "label": "Food Security",
+      "count": 0
+    },
+    "logistics": {
+      "label": "Logistics",
+      "count": 1
+    },
+    "aeronautics": {
+      "label": "Aeronautics",
+      "count": 1
+    },
+    "space": {
+      "label": "Space",
+      "count": 0
+    },
+    "fintech": {
+      "label": "Fintech",
+      "count": 0
+    },
+    "health": {
+      "label": "Health",
+      "count": 0
+    }
+  }
+}
