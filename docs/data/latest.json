@@ -1,28 +1,9 @@
 {
-  "generated_at": "2026-12-27T14:42:43.716627+00:00",
-  "generated_at_cet": "2026-12-27 15:42",
-  "total_articles": 54,
+  "generated_at": "2026-12-27T17:49:15.484929+00:00",
+  "generated_at_cet": "2026-12-27 18:49",
+  "total_articles": 47,
   "sources_fetched": 26,
   "articles": [
-    {
-      "id": "76aa70265874",
-      "title": "flydubai cancels evening flights to and from Beirut amid regional tensions",
-      "summary": "",
-      "link": "https://gulfnews.com/business/aviation/flydubai-cancels-evening-flights-to-and-from-beirut-amid-regional-tensions-1.500797333",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:37:31+00:00",
-      "sectors": [
-        {
-          "id": "aeronautics",
-          "label": "Aeronautics",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 4,
-      "relevance_score": 5
-    },
     {
       "id": "a699369a712b",
       "title": "UAE Property: ‘Do I need a UAE bank account to buy property in Dubai while living abroad?’",
@@ -32,19 +13,6 @@
       "source_lang": "en",
       "category": "uae",
       "published": "2026-12-27T06:17:27+00:00",
-      "sectors": [],
-      "bilateral_score": 4,
-      "relevance_score": 4
-    },
-    {
-      "id": "57388c942693",
-      "title": "UAE company names Sharjah bus-truck crash victims, mourns 14 ‘brothers’ lost on way to work",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/uae-company-names-sharjah-bus-truck-crash-victims-mourns-14-brothers-lost-on-way-to-work-1.500797372",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:15:15+00:00",
       "sectors": [],
       "bilateral_score": 4,
       "relevance_score": 4
@@ -186,14 +154,40 @@
       "relevance_score": 2
     },
     {
-      "id": "f5a5fc7a01f7",
-      "title": "UAE property regulations: What changed this year?",
+      "id": "00d71fa7403e",
+      "title": "Sheikh Hamdan welcomes global sports leaders as Dubai set to host World Sports Summit tomorrow",
       "summary": "",
-      "link": "https://www.thenationalnews.com/business/property/2026/12/26/uae-property-regulations-what-changed-this-year/",
-      "source": "The National",
+      "link": "https://gulfnews.com/sport/sheikh-hamdan-welcomes-global-sports-leaders-as-dubai-set-to-host-world-sports-summit-tomorrow-1.500797538",
+      "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-26T08:16:11+00:00",
+      "published": "2026-12-27T16:12:08+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "c840bf18ef84",
+      "title": "UAE New Year’s Eve 2027: Do’s and don’ts – what you can and cannot bring",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/dubai/uae-new-years-eve-2027-dos-and-donts-what-you-can-and-cannot-bring-1.500797570",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T16:05:12+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
+    },
+    {
+      "id": "bfc9ea73f434",
+      "title": "Middle East war: 10 key updates for UAE residents this evening, December 27",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T15:33:40+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
@@ -212,82 +206,17 @@
       "relevance_score": 2
     },
     {
-      "id": "9f6e88f8d955",
-      "title": "Dubai residents return thousands of dirhams in lost cash, gold jewellery to police",
+      "id": "91e78d63195e",
+      "title": "Sudan's Kasala region declares general mobilisation as fears grow of RSF advances",
       "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/dubai-residents-return-thousands-of-dirhams-in-lost-cash-gold-jewellery-to-police-1.500797458",
-      "source": "Gulf News",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/27/sudans-kasala-region-declares-general-mobilisation-as-fears-grow-of-rsf-advances/",
+      "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-27T13:15:25+00:00",
+      "published": "2026-12-27T16:35:24+00:00",
       "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "517d2a44a61b",
-      "title": "UAE Higher Education Award attracts over 1,400 entries",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/education/uae-higher-education-award-attracts-over-1400-entries-1.500797446",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T13:02:06+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "5bb0ba96d3c8",
-      "title": "Carrying alcohol or cigarettes to Dubai? Know the rules before you fly",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/carrying-alcohol-or-cigarettes-to-dubai-know-the-rules-before-you-fly-1.500797423",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T12:28:52+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "e83d759e5a7f",
-      "title": "Dubai opens new veterinary complex in Hatta to boost animal health and livestock care",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/dubai-opens-new-veterinary-complex-in-hatta-to-boost-animal-health-and-livestock-care-1.500797412",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T12:08:39+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "9357668f5247",
-      "title": "Abu Dhabi's Liwa 2027: Drone footage captures huge crowds as festival enters final week",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/abu-dhabi/abu-dhabis-liwa-2027-drone-footage-captures-huge-crowds-as-festival-enters-final-week-1.500797394",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:48:25+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "bd30ab4bec8c",
-      "title": "etisalat money, Wio Bank widen banking access for UAE residents earning Dh5,000 or less",
-      "summary": "",
-      "link": "https://gulfnews.com/business/etisalat-money-wio-bank-widen-banking-access-for-uae-residents-earning-dh5000-or-less-1.500795831",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-25T07:04:19+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
       "id": "7fd4553a559b",
@@ -524,6 +453,110 @@
       "relevance_score": 1
     },
     {
+      "id": "043694ed5883",
+      "title": "Middle East conflict: Iraq on alert over Iran-backed militia threats as Israel targets Hezbollah chief in Lebanon",
+      "summary": "",
+      "link": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T03:22:55+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "c874b33eb116",
+      "title": "Malayalam actor Tovino Thomas offers Rs100,000 to hospital-bound winner, wins praise",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/south-indian/malayalam-actor-tovino-thomas-offers-rs100000-to-hospital-bound-winner-wins-praise-1.500797605",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T17:10:16+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5393c95c7061",
+      "title": "Kashmir snowfall kills nine as decade's heaviest snow paralyses region",
+      "summary": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+      "link": "https://gulfnews.com/world/asia/india/kashmir-snowfall-kills-nine-as-decades-heaviest-snow-paralyses-region-1.500797431",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T16:22:05+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "b00595ab2703",
+      "title": "Congo Ebola outbreak tops 14,000 cases, death toll exceeds 7,000",
+      "summary": "Ebola in Congo tops 14,000 confirmed cases",
+      "link": "https://gulfnews.com/world/africa/congo-ebola-outbreak-tops-14000-cases-death-toll-exceeds-7000-1.500797557",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T16:01:26+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "13c691f69d6a",
+      "title": "Vodafone hit by cyberattack, limited customer data accessed",
+      "summary": "",
+      "link": "https://gulfnews.com/world/europe/vodafone-hit-by-cyberattack-limited-customer-data-accessed-1.500797572",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T15:57:58+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5a361090abdf",
+      "title": "Why auditors must look beyond the balance sheet to uncover cyber risks",
+      "summary": "",
+      "link": "https://gulfnews.com/business/banking/why-auditors-must-look-beyond-the-balance-sheet-to-uncover-cyber-risks-1.500797565",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T15:55:39+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "4c96a7192eff",
+      "title": "Akhil Akkineni trolled over remarks on Nivin Pauly’s ‘Bethlehem Kudumba Unit’",
+      "summary": "",
+      "link": "https://gulfnews.com/entertainment/south-indian/akhil-akkineni-trolled-over-remarks-on-nivin-paulys-bethlehem-kudumba-unit-1.500797541",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T15:13:40+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "f8af37574f95",
+      "title": "Virat Kohli-Anushka Sharma mobbed in Karnataka: Fresh video shows fans surrounding his car",
+      "summary": "",
+      "link": "https://gulfnews.com/sport/cricket/virat-kohli-anushka-sharma-mobbed-in-karnataka-fresh-video-shows-fans-surrounding-his-car-1.500797520",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-27T14:46:04+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
       "id": "b744948c008d",
       "title": "Saudi student still missing after swimming tragedy in South Africa",
       "summary": "",
@@ -545,19 +578,6 @@
       "source_lang": "en",
       "category": "uae",
       "published": "2026-12-27T14:11:14+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "043694ed5883",
-      "title": "Middle East conflict: Iraq on alert over Iran-backed militia threats as Israel targets Hezbollah chief in Lebanon",
-      "summary": "",
-      "link": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T03:22:55+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
@@ -600,129 +620,6 @@
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
-    },
-    {
-      "id": "0cd1aed78100",
-      "title": "India techie murder: ‘Will you kill me?’ Woman’s chilling texts to lover days before beheading",
-      "summary": "",
-      "link": "https://gulfnews.com/world/asia/india/india-techie-murder-will-you-kill-me-womans-texts-before-beheading-1.500797454",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T13:11:27+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "c685e0f7f084",
-      "title": "100 arrested, 31 police injured as anti-government protests turn violent in Tel Aviv",
-      "summary": "100 arrested, 31 police injured in Israel&apos;s anti-government riots",
-      "link": "https://gulfnews.com/world/mena/100-arrested-31-police-injured-as-anti-government-protests-turn-violent-in-tel-aviv-1.500797329",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T12:38:46+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "18673ebc3fda",
-      "title": "Lebanon condemns Israeli strikes after Hezbollah chief killed",
-      "summary": "Hezbollah supporters suspend airport blockade after Israel kills commander",
-      "link": "https://gulfnews.com/world/mena/lebanon-condemns-israeli-strikes-after-hezbollah-chief-killed-1.500797263",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T12:28:12+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "ab15f43f2206",
-      "title": "Kuwait: Two killed, nine injured in multi-vehicle crash on Al Salmi Road",
-      "summary": "",
-      "link": "https://gulfnews.com/world/gulf/kuwait/kuwait-two-killed-nine-injured-in-multi-vehicle-crash-on-al-salmi-road-1.500797399",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T12:09:42+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "ed648ca9ce97",
-      "title": "Kuwait introduces electronic work permit cancellation for final departure from January 1, 2027",
-      "summary": "",
-      "link": "https://gulfnews.com/world/gulf/kuwait/kuwait-introduces-electronic-work-permit-cancellation-for-final-departure-from-january-1-2027-1.500797388",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:37:58+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "b7c7d77abedd",
-      "title": "Salman Khan turns 61: New film titled ‘Monster’, set for May 27 release",
-      "summary": "",
-      "link": "https://gulfnews.com/entertainment/bollywood/salman-khan-turns-61-new-film-titled-monster-set-for-may-27-release-1.500797371",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:08:05+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "601e506e1e78",
-      "title": "Bazar no more: Historic Paris department store BHV shuts for good",
-      "summary": "India&apos;s Kohli slams &apos;frightening&apos; fans, urges privacy",
-      "link": "https://gulfnews.com/business/retail/virat-kohli-demands-privacy-after-fans-surround-car-with-wife-anushka-sharma-and-children-inside-1.500797341",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:03:34+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "b405ecc0b6ea",
-      "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-      "summary": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-      "link": "https://gulfnews.com/world/europe/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says-1.500797324",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:02:26+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "eebec0aff9c8",
-      "title": "Techie Tonic: How AI is changing cyber threats and putting businesses at risk",
-      "summary": "",
-      "link": "https://gulfnews.com/technology/techie-tonic-how-ai-is-changing-cyber-threats-and-putting-businesses-at-risk-1.500797360",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-27T11:00:56+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
     }
   ],
   "sector_summary": {
@@ -732,7 +629,7 @@
     },
     "ai_tech": {
       "label": "AI & New Technologies",
-      "count": 2
+      "count": 1
     },
     "climate": {
       "label": "Climate Transition",
@@ -748,7 +645,7 @@
     },
     "aeronautics": {
       "label": "Aeronautics",
-      "count": 1
+      "count": 0
     },
     "space": {
       "label": "Space",
