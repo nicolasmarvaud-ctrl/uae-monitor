@@ -1,9 +1,28 @@
 {
-  "generated_at": "2026-12-30T15:22:52.642135+00:00",
-  "generated_at_cet": "2026-12-30 16:22",
-  "total_articles": 60,
+  "generated_at": "2026-12-30T19:05:42.364213+00:00",
+  "generated_at_cet": "2026-12-30 20:05",
+  "total_articles": 44,
   "sources_fetched": 26,
   "articles": [
+    {
+      "id": "14fcf5548637",
+      "title": "Israel welcomes UAE's decision to advance criminal trial in flydubai terror case",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/israel-welcomes-uaes-decision-to-advance-criminal-trial-in-flydubai-terror-case-1.500800987",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-30T17:00:56+00:00",
+      "sectors": [
+        {
+          "id": "aeronautics",
+          "label": "Aeronautics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 6,
+      "relevance_score": 7
+    },
     {
       "id": "14e56cb32570",
       "title": "New Year 2027 fireworks in the UAE: Where to watch displays in Dubai, Abu Dhabi and beyond",
@@ -18,30 +37,6 @@
       "relevance_score": 6
     },
     {
-      "id": "6cd307cedd90",
-      "title": "Omani co-pilot accused of flydubai hijacking to stand trial on terrorism charges",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/30/omani-co-pilot-accused-of-flydubai-hijacking-to-stand-trial-on-terrorism-charges/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T09:07:22+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        },
-        {
-          "id": "aeronautics",
-          "label": "Aeronautics",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 4,
-      "relevance_score": 6
-    },
-    {
       "id": "2743982046d8",
       "title": "What Dubai's rental index tells us about Abu Dhabi's new rent rules",
       "summary": "",
@@ -53,6 +48,38 @@
       "sectors": [],
       "bilateral_score": 4,
       "relevance_score": 4
+    },
+    {
+      "id": "d804f76121de",
+      "title": "Sheikh Hamdan bin Zayed Al Nahyan opens two new Etihad Rail stations",
+      "summary": "",
+      "link": "https://gulfnews.com/uae/transport/sheikh-hamdan-bin-zayed-al-nahyan-opens-two-new-etihad-rail-stations-1.500763582",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-11-27T17:11:56+00:00",
+      "sectors": [
+        {
+          "id": "logistics",
+          "label": "Logistics",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 2,
+      "relevance_score": 3
+    },
+    {
+      "id": "85f8a1ec7009",
+      "title": "Dubai sets new fines and fees for drivers and operators of autonomous vehicles",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-sets-new-fines-and-fees-for-drivers-and-operators-of-autonomous-vehicles/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-30T15:38:56+00:00",
+      "sectors": [],
+      "bilateral_score": 2,
+      "relevance_score": 2
     },
     {
       "id": "7300cb58e8ea",
@@ -120,79 +147,66 @@
       "relevance_score": 2
     },
     {
-      "id": "c8569aed9cba",
-      "title": "Middle East war: 6 things UAE residents need to know this evening (Dec 30, 2026)",
+      "id": "b8b3f1c1c8fb",
+      "title": "Heavy rain lashes Khorfakkan as UAE braces for wet and windy New Year’s Eve",
       "summary": "",
-      "link": "https://gulfnews.com/uae/middle-east-war-6-things-uae-residents-need-to-know-this-evening-dec-30-2026-1.500800772",
+      "link": "https://gulfnews.com/uae/weather/heavy-rain-lashes-khorfakkan-as-uae-braces-for-wet-and-windy-new-years-eve-1.500801009",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:44:45+00:00",
+      "published": "2026-12-30T17:57:01+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
     },
     {
-      "id": "47e9fc1fe726",
-      "title": "Dubai New Year’s Eve: 4,130 volunteers sign up to support police",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/dubai-new-years-eve-4130-volunteers-sign-up-to-support-police-1.500799488",
+      "id": "11c49fb48c54",
+      "title": "Awqaf Dubai launches ‘Rushd’ to empower newly legal adults to manage, invest their wealth",
+      "summary": "Awqaf Dubai launches ‘Rushd’ to empower newly legal adults to manage, invest their wealth",
+      "link": "https://gulfnews.com/uae/dubai/awqaf-dubai-launches-rushd-to-empower-newly-legal-adults-to-manage-invest-their-wealth-1.500800793",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:08:15+00:00",
+      "published": "2026-12-30T17:52:18+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
     },
     {
-      "id": "6da7d390b641",
-      "title": "Sharjah to open restored heritage houses in Heart of Sharjah on January 19",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/sharjah-to-open-restored-heritage-houses-in-heart-of-sharjah-on-january-19-1.500800796",
+      "id": "515b64b906e7",
+      "title": "Sharjah Ruler receives congratulatory message from Kuwait’s Emir post surgery",
+      "summary": "Sharjah Ruler receives congratulatory message from Kuwait’s Emir",
+      "link": "https://gulfnews.com/uae/sharjah-ruler-receives-congratulatory-message-from-kuwaits-emir-post-surgery-1.500801000",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:06:01+00:00",
+      "published": "2026-12-30T17:35:48+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
     },
     {
-      "id": "0a8762079893",
-      "title": "“You can listen to nature there”: a photographer’s mission to show the Abu Dhabi mangroves you don’t know",
+      "id": "a54d47436a23",
+      "title": "IShowSpeed brings football fever to Dubai",
       "summary": "",
-      "link": "https://gulfnews.com/uae/abu-dhabi/you-can-listen-to-nature-there-a-photographers-mission-to-show-the-abu-dhabi-mangroves-you-dont-know-1.500800681",
+      "link": "https://gulfnews.com/entertainment/ishowspeed-brings-football-fever-to-dubai-1.500800957",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:05:40+00:00",
+      "published": "2026-12-30T17:07:57+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
     },
     {
-      "id": "96a5ff72d7e2",
-      "title": "Honor Magic9 Pro Max hits UAE stores, bringing Hollywood-grade cinematography to your pocket",
+      "id": "43eadfb61460",
+      "title": "New Year 2027: Ajman announces fireworks at five locations across the emirate",
       "summary": "",
-      "link": "https://gulfnews.com/gn-reach/honor-magic9-pro-max-hits-uae-stores-bringing-hollywood-grade-cinematography-to-your-pocket-1.500800788",
+      "link": "https://gulfnews.com/uae/ajman/new-year-2027-ajman-announces-fireworks-at-five-locations-across-the-emirate-1.500800911",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T13:58:40+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
-    },
-    {
-      "id": "c6ff8a080dc0",
-      "title": "Dubai RTA offers free shuttle buses for New Year's Eve celebrations",
-      "summary": "",
-      "link": "https://gulfnews.com/uae/dubai/dubai-rta-offers-free-shuttle-buses-for-new-years-eve-celebrations-1.500800780",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:43:35+00:00",
+      "published": "2026-12-30T15:43:41+00:00",
       "sectors": [],
       "bilateral_score": 2,
       "relevance_score": 2
@@ -211,30 +225,55 @@
       "relevance_score": 2
     },
     {
-      "id": "77a69238159b",
-      "title": "From meeting two Oscar winners to fish shopping with Nobu to watching Shah Rukh Khan's King at 4.30am: My wildly entertaining 2026 in the UAE",
+      "id": "4ce76102aa2a",
+      "title": "Tech executives offer competing visions of AI's future",
       "summary": "",
-      "link": "https://gulfnews.com/entertainment/from-meeting-two-oscar-winners-to-fish-shopping-with-nobu-to-watching-shah-rukh-khans-king-at-430am-my-wildly-entertaining-2026-in-the-uae-1.500800609",
-      "source": "Gulf News",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/30/mustafa-suleyman-ai-alexandr-wang-comments/",
+      "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T12:58:38+00:00",
-      "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "published": "2026-12-30T18:11:23+00:00",
+      "sectors": [
+        {
+          "id": "ai_tech",
+          "label": "AI & New Technologies",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
-      "id": "afda0a3433be",
-      "title": "Dubai to get more wedding halls, community majlises under new agreement",
+      "id": "74a07e77e9c1",
+      "title": "Gianni Infantino urged to step in over anti-Arab football chants in Israel",
       "summary": "",
-      "link": "https://gulfnews.com/uae/dubai-to-get-more-wedding-halls-community-majlises-under-new-agreement-1.500800665",
-      "source": "Gulf News",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/30/gianni-infantino-urged-to-step-in-over-anti-arab-football-chants-in-israel/",
+      "source": "The National",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T12:19:08+00:00",
+      "published": "2026-12-30T17:43:50+00:00",
       "sectors": [],
-      "bilateral_score": 2,
-      "relevance_score": 2
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1680dca82adf",
+      "title": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
+      "summary": "",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
+      "source": "The National",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-30T16:06:20+00:00",
+      "sectors": [
+        {
+          "id": "energy",
+          "label": "Energy",
+          "score": 1
+        }
+      ],
+      "bilateral_score": 0,
+      "relevance_score": 1
     },
     {
       "id": "1bb2fda122aa",
@@ -484,51 +523,6 @@
       "relevance_score": 1
     },
     {
-      "id": "2d44972d6a62",
-      "title": "Hiam Abbass to star in sci-fi film set in Gaza in 2048",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/30/hiam-abbass-to-star-in-sci-fi-film-set-in-gaza-in-2048/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T08:50:05+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "7b2a4faf2a8f",
-      "title": "Turkey says Russian S-400 defence systems have left country",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/30/turkey-says-russian-s-400-defence-systems-have-left-country/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T08:35:19+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "7f6469ebdae7",
-      "title": "Tanker at Aramco refinery struck by projectile, UKMTO says",
-      "summary": "",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/",
-      "source": "The National",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T08:09:45+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
       "id": "19b521e78bff",
       "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
       "summary": "",
@@ -542,274 +536,67 @@
       "relevance_score": 1
     },
     {
-      "id": "7747287e7048",
-      "title": "Houthi warning to Saudi ports raises Red Sea shipping fears",
+      "id": "865d547fde22",
+      "title": "Jaipur child abuse case: American national sent to 3 more days of police remand",
+      "summary": "Jaipur child abuse case: American national sent to 3 more days of police remand",
+      "link": "https://gulfnews.com/world/asia/india/jaipur-child-abuse-case-american-national-sent-to-3-more-days-of-police-remand-1.500801014",
+      "source": "Gulf News",
+      "source_lang": "en",
+      "category": "uae",
+      "published": "2026-12-30T18:21:12+00:00",
+      "sectors": [],
+      "bilateral_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "53db7223c66f",
+      "title": "JNU student found dead in Barak Hostel room as police investigate head injury",
       "summary": "",
-      "link": "https://gulfnews.com/world/gulf/saudi/houthi-warning-to-saudi-ports-raises-red-sea-shipping-fears-1.500800851",
+      "link": "https://gulfnews.com/world/asia/india/jnu-student-found-dead-in-barak-hostel-room-as-police-investigate-head-injury-1.500801010",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:27:10+00:00",
+      "published": "2026-12-30T18:00:56+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "c697b4359b2d",
-      "title": "Mamitha Baiju gets 'India's Biggest Female Superstar' tag in Hyderabad as 2026 films near Rs 10 billion",
+      "id": "f8afa8a3d4a2",
+      "title": "Saudi Arabia opens Hajj package bookings for domestic pilgrims for 2027 season",
       "summary": "",
-      "link": "https://gulfnews.com/entertainment/south-indian/mamitha-baiju-gets-indias-biggest-female-superstar-tag-in-hyderabad-as-2026-films-near-rs-10-billion-1.500800833",
+      "link": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-opens-hajj-package-bookings-for-domestic-pilgrims-for-2027-season-1.500800980",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T14:20:23+00:00",
+      "published": "2026-12-30T17:54:25+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "65c9a0d7d81f",
-      "title": "Mohammed bin Rashid forms Board of Trustees for ‘Mohammed Bin Rashid Al Maktoum Charitable Establishment’",
-      "summary": "Mohammed bin Rashid issues Decision on Board of Trustees of ‘Mohammed Bin Rashid Al Maktoum Charitable Establishment’",
-      "link": "https://gulfnews.com/uae/dubai/c40ghcv-mohammed-bin-rashid-issues-decision-board-trustees-1.500800786",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T14:00:39+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "e624ef90b267",
-      "title": "Neymar welcomes fifth child as Santos star celebrates birth of baby girl Mariah",
+      "id": "067c71367f7b",
+      "title": "Oman extradites three suspects over jewellery theft in Muscat",
       "summary": "",
-      "link": "https://gulfnews.com/sport/football/neymar-welcomes-fifth-child-as-santos-star-celebrates-birth-of-baby-girl-mariah-1.500800801",
+      "link": "https://gulfnews.com/world/gulf/oman/oman-extradites-three-suspects-over-jewellery-theft-in-muscat-1.500800972",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T13:53:46+00:00",
+      "published": "2026-12-30T16:48:42+00:00",
       "sectors": [],
       "bilateral_score": 0,
       "relevance_score": 1
     },
     {
-      "id": "947ab58d0f2a",
-      "title": "Struggling Indian airline SpiceJet extends flight suspension",
-      "summary": "",
-      "link": "https://gulfnews.com/business/aviation/struggling-indian-airline-spicejet-extends-flight-suspension-2-1.500800789",
+      "id": "fa114b81368b",
+      "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died",
+      "summary": "Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died",
+      "link": "https://gulfnews.com/entertainment/philomena-lee-irish-mother-who-inspired-oscar-nominated-film-about-the-search-for-her-son-has-died-1.500800885",
       "source": "Gulf News",
       "source_lang": "en",
       "category": "uae",
-      "published": "2026-12-30T13:42:40+00:00",
+      "published": "2026-12-30T15:58:50+00:00",
       "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "a32b1a68d4f9",
-      "title": "Why Netanyahu refuses to move out as Israel’s new PM lives in a hotel",
-      "summary": "Netanyahu stays put, Eisenkot forced to live in hotel",
-      "link": "https://gulfnews.com/world/mena/why-netanyahu-refuses-to-move-out-as-israel-s-new-pm-lives-in-a-hotel-1.500800781",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:41:36+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "4f3826f43eea",
-      "title": "Will AI get smarter than you by 2027? Microsoft AI boss makes 15 bold predictions",
-      "summary": "",
-      "link": "https://gulfnews.com/business/will-ai-get-smarter-than-you-by-2027-microsoft-ai-boss-makes-15-bold-predictions-1.500800749",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:24:15+00:00",
-      "sectors": [
-        {
-          "id": "ai_tech",
-          "label": "AI & New Technologies",
-          "score": 1
-        }
-      ],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "6867bc19b929",
-      "title": "Syrian policeman sentenced to jail over detainee's death",
-      "summary": "Syrian policeman sentenced to jail over detainee&apos;s death",
-      "link": "https://gulfnews.com/world/mena/syrian-policeman-sentenced-to-jail-over-detainees-death-1.500800743",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:17:42+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "3a7c7896bb4c",
-      "title": "Passenger burned as device catches fire on Toronto-bound United flight",
-      "summary": "",
-      "link": "https://gulfnews.com/business/aviation/passenger-burned-as-device-catches-fire-on-toronto-bound-united-flight-1.500800740",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:17:20+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "2289d7fb85f8",
-      "title": "Gunmen kill four police in northwest Pakistan, officials say",
-      "summary": "Gunmen kill four police in northwest Pakistan, officials say",
-      "link": "https://gulfnews.com/world/asia/pakistan/gunmen-kill-four-police-in-northwest-pakistan-officials-say-1.500800739",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:14:47+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "dcdf082f3f67",
-      "title": "Santos goalkeeper Diógenes Vinicius dies in tragic Brazil speedboat accident",
-      "summary": "",
-      "link": "https://gulfnews.com/sport/santos-goalkeeper-di%C3%B3genes-vinicius-dies-in-tragic-brazil-speedboat-accident-1.500800745",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:09:29+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "2e23f5b02206",
-      "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
-      "summary": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
-      "link": "https://gulfnews.com/world/africa/nigeria-police-launch-manhunt-for-afrobeats-star-after-3-die-in-concert-unrest-1.500800682",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:09:06+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "84cf0d03c971",
-      "title": "Countdown begins for opening of Souq Al Jubail in Khorfakkan",
-      "summary": "",
-      "link": "https://gulfnews.com/business/retail/countdown-begins-for-opening-of-souq-al-jubail-in-khorfakkan-1.500800726",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:00:11+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "4c97571b7a73",
-      "title": "Flagship ambitions, budget prices: Five phones to consider",
-      "summary": "",
-      "link": "https://gulfnews.com/best-buys/BestBuys-lifestyle/flagship-ambitions-budget-prices-five-phones-to-consider-1.500800301",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T13:00:00+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "5af081d7e2ce",
-      "title": "Bryson DeChambeau and Talor Gooch waive LIV Golf claims as league shuts down",
-      "summary": "",
-      "link": "https://gulfnews.com/sport/bryson-dechambeau-and-talor-gooch-waive-liv-golf-claims-as-league-shuts-down-1.500800705",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T12:41:25+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "7a3d2e8d8d59",
-      "title": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows'",
-      "summary": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked &apos;like cows&apos;",
-      "link": "https://gulfnews.com/lifestyle/fashion/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows-1.500800616",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T12:33:18+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "c6376b975540",
-      "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
-      "summary": "Mongolia enthrones boy as Buddhist leader",
-      "link": "https://gulfnews.com/world/asia/mongolia-enthrones-boy-as-buddhist-leader-risking-china-ire-2-1.500800660",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T12:15:25+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "693a3d786fe6",
-      "title": "India snow fury: Death toll rises to 28, over 42,000 evacuated",
-      "summary": "India snow fury: Toll rises to 28, 42,000 evacuated",
-      "link": "https://gulfnews.com/world/asia/india/india-snow-fury-death-toll-rises-to-28-over-42-000-evacuated-1.500800602",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T12:11:38+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "d1d69da27504",
-      "title": "How to make a statement with fragrance",
-      "summary": "",
-      "link": "https://gulfnews.com/best-buys/BestBuys-lifestyle/how-to-make-a-statement-with-fragrance-1.500800239",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T12:00:00+00:00",
-      "sectors": [],
-      "bilateral_score": 0,
-      "relevance_score": 1
-    },
-    {
-      "id": "9e22cd2687d8",
-      "title": "Tanker at Saudi refinery hit by drones: maritime agencies",
-      "summary": "Saudi Jazan refinery attacked: maritime agency",
-      "link": "https://gulfnews.com/world/gulf/saudi/tanker-at-saudi-refinery-hit-by-drones-maritime-agencies-1.500800153",
-      "source": "Gulf News",
-      "source_lang": "en",
-      "category": "uae",
-      "published": "2026-12-30T11:56:12+00:00",
-      "sectors": [
-        {
-          "id": "energy",
-          "label": "Energy",
-          "score": 1
-        }
-      ],
       "bilateral_score": 0,
       "relevance_score": 1
     }
@@ -817,7 +604,7 @@
   "sector_summary": {
     "energy": {
       "label": "Energy",
-      "count": 3
+      "count": 1
     },
     "ai_tech": {
       "label": "AI & New Technologies",
@@ -833,7 +620,7 @@
     },
     "logistics": {
       "label": "Logistics",
-      "count": 0
+      "count": 1
     },
     "aeronautics": {
       "label": "Aeronautics",
